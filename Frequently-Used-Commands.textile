@@ -1,0 +1,9 @@
+# Grepping multiple keywords(CRITICAL, ERROR or WARNING) from a file:
+<pre>grep -E "CRITICAL|ERROR|WARNING" log.txt</pre>
+# Remove all files of a specific extension:
+<pre>find . -name "*.pyc" | xargs rm</pre>
+
+h3. vi
+
+# Delete all lines with keywords:
+<pre>g/somekeywords/d</pre>
