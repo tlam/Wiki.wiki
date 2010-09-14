@@ -18,3 +18,4 @@ h3. Web Frameworks
 
 # [[Django]]
 # [[Rails]]
+# [[Rails 3 Authentication]]
