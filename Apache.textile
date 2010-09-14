@@ -1,0 +1,3 @@
+# Allow username/password authentication through Apache/WSGI
+In your apache configuration file, specify:
+<pre>WSGIPassAuthorization On</pre>
