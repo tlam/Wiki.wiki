@@ -1,3 +1,50 @@
 # html output and fadeIn
 <pre><code>$(".ajax-output").hide().html("Some output").fadeIn("slow");
 </code></pre>
+
+h3. Tabs
+
+<pre>
+<!-- html -->
+<ul class="tabs">
+  <li id="python-tab" class="current-selection">Python</li>
+  <li id="ruby-tab">Ruby</li>
+</ul>
+</pre>
+
+<pre>
+/** tabs.css **/
+.tabs {
+  list-style: none;
+  overflow: auto;
+  margin: 0;
+  padding: 0;
+} 
+
+.tabs li {
+  border-right: 1px solid #A0B1B8;
+  color: #5A4099;
+  cursor: pointer;
+  float: left;
+  font-weight: bold;
+  padding: 0.5em;
+  text-align: center;
+  width: 12em;
+}
+
+.tab {
+  display: none;
+}
+
+.show {
+  display: block;
+}
+
+.current-selection {
+  background: #EEE;
+}
+</pre>
+
+<pre>
+
+</pre>
