@@ -2,6 +2,9 @@
 <pre>grep -E "CRITICAL|ERROR|WARNING" log.txt</pre>
 # Remove all files of a specific extension:
 <pre>find . -name "*.pyc" | xargs rm</pre>
+# Testing a new domain name
+In @/etc/hosts@, set the server's IP to the new domain name:
+<pre>xx.xxx.xx.xx  my-new-domain-name.com</pre>
 
 h3. vi
 
