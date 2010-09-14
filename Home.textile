@@ -1,11 +1,11 @@
-h2. Language
+h3. Language
 
 # [[Python]]
 
-h2. Database
+h3. Database
 
 # [[PostgreSQL]]
 
-h2. Web Frameworks
+h3. Web Frameworks
 
 # [[Rails]]
