@@ -8,7 +8,7 @@ h3. 9.10 Karmic
 h3. Guest VM
 
 # Check if VMware tools is running:
-<pre><code>/etc/init.d/vmware-tools status</code></pre>
+<pre>/etc/init.d/vmware-tools status</pre>
 # Run VMware tools:
 <pre><code>/etc/init.d/vmware-tools start</code></pre>
 # Run VMware tools as a service:
