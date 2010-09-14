@@ -25,4 +25,5 @@ Alternatively, just start a new project with your current version of Rails and c
 :timestamp, :time, :date, :binary, :boolean</pre>
 # Run a specific unit test from your project folder:
 <pre>rake test:units TEST=test/unit/your_model_test.rb</pre>
-
+# Check for pending migrations:
+<pre>rake db:abort_if_pending_migrations</pre>
