@@ -10,6 +10,6 @@ h3. Guest VM
 # Check if VMware tools is running:
 <pre>/etc/init.d/vmware-tools status</pre>
 # Run VMware tools:
-<pre><code>/etc/init.d/vmware-tools start</code></pre>
+<pre>/etc/init.d/vmware-tools start</pre>
 # Run VMware tools as a service:
-<pre><code>sudo service vmware-tools start</code></pre>
+<pre>sudo service vmware-tools start</pre>
