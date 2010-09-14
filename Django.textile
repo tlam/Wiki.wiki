@@ -27,7 +27,7 @@ This does not apply to shared Django apps.  Re-using models from another Django 
 # sharings/abstract_models.py
 from django.db import models
 
-class AbstractSharing(models.Model):
+class AbstractShare(models.Model):
     name = models.CharField(max_length=100)
 
     class Meta:
@@ -41,7 +41,7 @@ from django.db import models
 
 from sharings.abstract_models import AbstractSharing
 
-class Sharing(AbstractSharing):
+class Share(AbstractSharing):
     pass
 </pre>
 
