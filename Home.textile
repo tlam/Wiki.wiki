@@ -10,7 +10,6 @@ h3. Database
 
 h3. OS
 
-# [[Linux]]
 # [[Ubuntu]]
 
 h3. Platforms
