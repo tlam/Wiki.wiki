@@ -1,4 +1,9 @@
-# Check a unicode name
-<pre><code class="python">import unicodedata
+# Check a unicode name 
+<pre><code>import unicodedata
 unicodedata.name(u'\u00c3')
-unicodedata.name(u'\u00a9')</code></pre>
+unicodedata.name(u'\u00a9')
+</code></pre>
+# Check substring in string
+<pre><code>if 'Hi' in 'Hi There':
+    print 'Success!'
+</code></pre>
