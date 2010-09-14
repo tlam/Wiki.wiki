@@ -4,3 +4,10 @@ h3. 9.10 Karmic
 <pre><code>~$ ps l | grep Z
 ~$ kill -9 <PPID>
 </code></pre>
+
+h3. Guest VM
+
+# Check if VMware tools is running:
+<pre><code>/etc/init.d/vmware-tools status</code></pre>
+# Run VMware tools:
+<pre><code>/etc/init.d/vmware-tools start</code></pre>
