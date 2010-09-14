@@ -1,0 +1,3 @@
+# Diff a file between 2 revisions:
+<pre><code>svn diff -r 113:117 views.py
+</code></pre>
