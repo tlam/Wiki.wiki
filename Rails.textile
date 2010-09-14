@@ -6,5 +6,7 @@ h1. Rails 3
 <pre><code>project/config/database.yml</code></pre>
 # Create your database:
 <pre><code>rake db:create</code></pre>
-# Scaffolding:
+# Generate controller:
 <pre><code>rails generate controller home index</code></pre>
+# Scaffold:
+<pre><code>rails generate scaffold Post name:string title:string content:text</pre></code>
