@@ -5,7 +5,7 @@
 Use double quotes instead of single quotes when returning the data:
 <pre><code>data = '{"output": "hello"}'</code></pre>
 
-h3. Running Django code from a script(sort of)
+h2. Running Django code from a script(sort of)
 
 # Create a @test.py@ script at the Django project level
 # Run your django shell: @python manage.py shell@
@@ -15,7 +15,7 @@ reload(test)
 </code></pre>
 # From there on, apply changes to your @test.py@ file and run @reload(test)@ from the shell to see your latest changes
 
-h3. Accessing models from another Django project
+h2. Accessing models from another Django project
 
 Pre-conditions:
 # You want to use existing models and data from another Django project
@@ -47,7 +47,7 @@ class Share(AbstractSharing):
 
 @db_table@ is the table name of the model that will actually be created.
 
-h3. AJAX
+h2. AJAX
 
 h4. html
 
@@ -95,3 +95,17 @@ def ajax_call(request):
         data = {'output': 'failure'}
     return HttpResponse(simplejson.dumps(data), mimetype="application/javascript")
 </pre>
+
+h2. A test settings
+
+Sometimes, there are development settings variable that are not compatible while running Django tests.  This situation can be remedied by creating a @test_settings.py@ file within your Django project directory:
+
+<pre>
+# test_settings.py
+from settings import *
+
+CACHE_BACKEND = 'dummy:///'
+</pre>
+
+The above is then invoked whenever a test is run:
+<pre>python manage.py test my_app --settings=test_settings</pre>
