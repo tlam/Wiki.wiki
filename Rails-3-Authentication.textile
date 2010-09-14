@@ -107,3 +107,11 @@ private
   end
 end
 </pre>
+
+5) Update your @config/routes.rb@
+
+<pre>
+  match 'admin' => 'admin#index'
+  match 'login' => 'admin#login', :as => 'login'
+  match 'logout' => 'admin#logout'
+</pre>
