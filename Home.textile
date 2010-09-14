@@ -10,6 +10,10 @@ h3. OS
 
 # [[Ubuntu]]
 
+h3. Platforms
+
+# [[Heroku]]
+
 h3. Web Frameworks
 
 # [[Django]]
