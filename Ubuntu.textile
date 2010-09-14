@@ -1,9 +1,13 @@
-h3. 9.10 Karmic
+h3. 10.04 Lucid
 
 # Find and kill a zombie process
 <pre><code>~$ ps l | grep Z
 ~$ kill -9 <PPID>
 </code></pre>
+# Upgrade the current linux distribution from the CLI:
+<pre>apt-get dist-upgrade</pre>
+# Restart GUI from the CLI:
+<pre>sudo /etc/init.d/gdm restart</pre>
 
 h3. Guest VM
 
