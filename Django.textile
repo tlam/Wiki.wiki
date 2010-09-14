@@ -5,6 +5,16 @@
 Use double quotes instead of single quotes when returning the data:
 <pre><code>data = '{"output": "hello"}'</code></pre>
 
+h3. Running Django code from a script(sort of)
+
+# Create a @test.py@ script at the Django project level
+# Run your django shell: @python manage.py shell@
+# Enter the following:
+<pre><code>import test
+reload(test)
+</code></pre>
+# From there on, apply changes to your @test.py@ file and run @reload(test)@ from the shell to see your latest changes
+
 h3. AJAX
 
 h4. html
