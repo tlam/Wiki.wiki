@@ -3,5 +3,4 @@ h3. Subversion
 # If a folder is not present in the repo anymore, the following error will show up:
 <pre><code>svn: REPORT request failed on '/repo/project_gotham/!svn/vcc/default'
 svn: Target path does not exist
-</code></pre>
-Remove the folder manually locally.
+</code></pre>Remove the folder manually locally.
