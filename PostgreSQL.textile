@@ -1,18 +1,10 @@
 From a psql shell:
 
 # List databases: 
-<pre><code class="ruby">
-\l
-</code></pre>
+<pre><code>\l</code></pre>
 # Connect to a database:
-<pre><code>
-\c database_name
-</code></pre>
+<pre><code>\c database_name</code></pre>
 # List tables in a database:
-<pre><code>
-\d
-</code></pre>
+<pre><code>\d</code></pre>
 # Show table columns:
-<pre><code>
-\d table_name
-</code></pre>
+<pre><code>\d table_name</code></pre>
