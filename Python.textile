@@ -1,4 +1,5 @@
 # Check a unicode name
-<pre><code>import unicodedata
+<pre><code class="python">import unicodedata
+
 unicodedata.name(u'\u00c3')
 unicodedata.name(u'\u00a9')</code></pre>
