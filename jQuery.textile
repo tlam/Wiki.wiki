@@ -6,6 +6,9 @@ h3. Tabs
 
 <pre>
 <!-- html -->
+<script type="text/javascript" src="/media/js/jquery.min.js"></script> 
+<script type="text/javascript" src="/media/js/tabs.js"></script> 
+
 <ul class="tabs">
   <li id="python-tab" class="current-selection">Python</li>
   <li id="ruby-tab">Ruby</li>
@@ -46,5 +49,15 @@ h3. Tabs
 </pre>
 
 <pre>
-
+/* tabs.js */
+$(document).ready(function() {
+    $(".tabs li").click(function() {
+        var id_val = $(this).attr("id");
+        $(".tabs li").removeClass("current-selection");
+        $(this).addClass("current-selection");
+        var section = id_val.replace('-tab', '');
+        $(".tab").hide();
+        $("#" + section).show();
+    }); 
+});
 </pre>
