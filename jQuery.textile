@@ -13,6 +13,14 @@ h3. Tabs
   <li id="python-tab" class="current-selection">Python</li>
   <li id="ruby-tab">Ruby</li>
 </ul>
+
+<div id="python" class="tab">
+  Python stuffs ...
+</div>
+
+<div id="ruby" class="tab">
+  Ruby stuffs ...
+</div>
 </pre>
 
 <pre>
