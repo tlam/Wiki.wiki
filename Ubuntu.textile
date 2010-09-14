@@ -1,0 +1,6 @@
+h3. 9.10 Karmic
+
+# Find and kill a zombie process
+<pre><code>~$ ps l | grep Z
+~$ kill -9 <PPID>
+</code></pre>
