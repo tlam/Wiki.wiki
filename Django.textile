@@ -17,7 +17,35 @@ reload(test)
 
 h3. Accessing models from another Django project
 
-Django 1.2+ is required for multiple db connections.  Re-using models from another Django project can be challenging if the model code is tightly couple to the other project and external dependencies.  The best way to share models across Django projects is to create an abstract model ( need to test that )
+Pre-conditions:
+# You want to use existing models and data from another Django project
+# You are using Django 1.2 +
+
+This does not apply to shared Django apps.  Re-using models from another Django project can be challenging if the model code is tightly couple to the other project and external dependencies.  The best way to share models across multiple Django projects is to create an abstract model with the bare minimum of code.  Make sure only Django libraries are imported:
+
+<pre>
+# sharings/abstract_models.py
+from django.db import models
+
+class AbstractSharing(models.Model):
+    name = models.CharField(max_length=100)
+
+    class Meta:
+        abstract = True
+        db_table = 'sharings_share'
+</pre>
+
+<pre>
+# sharings/models.py
+from django.db import models
+
+from sharings.abstract_models import AbstractSharing
+
+class Sharing(AbstractSharing):
+    pass
+</pre>
+
+@db_table@ is the table name of the model that will actually be created.
 
 h3. AJAX
 
