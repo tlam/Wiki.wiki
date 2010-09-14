@@ -8,13 +8,11 @@ unicodedata.name(u'\u00a9')
     print 'Success!'
 </code></pre>
 # gaierror
-<pre><code>
-socket.gaierror: [Errno -2] Name or service not known
+<pre><code>socket.gaierror: [Errno -2] Name or service not known
 </code></pre>
 Make sure that your ethernet or wireless is connected to the network or internet.
 # Tracing a script
-<pre><code>
-python -m trace --trace test.py
+<pre><code>python -m trace --trace test.py
 </code></pre>
 
 h3. PyFlakes
