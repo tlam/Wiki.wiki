@@ -7,3 +7,7 @@ unicodedata.name(u'\u00a9')
 <pre><code>if 'Hi' in 'Hi There':
     print 'Success!'
 </code></pre>
+
+h3. PyFlakes
+
+PyFlakes is a great tool to clean up your code but it has some options lacking such as ignoring certain folders or warnings.
