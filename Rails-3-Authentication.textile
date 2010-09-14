@@ -115,3 +115,31 @@ end
   match 'login' => 'admin#login', :as => 'login'
   match 'logout' => 'admin#logout'
 </pre>
+
+6) Login view @app/views/admin/login.html.erb@
+
+<pre>
+<div class="depot-form">
+  <% form_tag(login_path, :method => "post") do %>
+    <fieldset>
+      <legend>Please Log In</legend>
+
+      <div>
+        <label for="name">Name:</label>
+        <%= text_field_tag :name, params[:name] %>
+      </div>
+
+      <div>
+        <label for="password">Password:</label>
+        <%= password_field_tag :password, params[:password] %>
+      </div>
+
+      <div>
+        <%= submit_tag "Login" %>
+      </div>
+    </fieldset>
+  <% end %>
+</div>
+</pre>
+
+7)
