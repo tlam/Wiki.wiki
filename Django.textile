@@ -4,3 +4,5 @@
 # Returning JSON from AJAX calls:
 Use double quotes instead of single quotes when returning the data:
 <pre><code>data = '{"output": "hello"}'</code></pre>
+
+h3. AJAX
