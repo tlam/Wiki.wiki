@@ -22,4 +22,6 @@ Alternatively, just start a new project with your current version of Rails and c
 <pre>rails generate scaffold Post name:string title:string content:text</pre>
 # The types supported by Active Record are <pre>:primary_key, :string, :text, :integer, :float, :decimal, 
 :datetime, :timestamp, :time, :date, :binary, :boolean</pre>
+# Run a specific unit test:
+<pre>rake test:units TEST=test/unit/your_model_test.rb</pre>
 
