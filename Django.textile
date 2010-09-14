@@ -6,3 +6,50 @@ Use double quotes instead of single quotes when returning the data:
 <pre><code>data = '{"output": "hello"}'</code></pre>
 
 h3. AJAX
+
+h4. html
+
+<pre>
+<input type="text" id="ajax-input" value="AJAX Input" />
+<input type="button" id="update" value="Update" />
+<div class="ajax-output"></div>
+</pre>
+
+h4. jQuery
+
+<pre>
+$(document).ready(function() {
+    $("#update").click(function() {
+        $.getJSON("/ajax_call/",
+            {
+                ajax_input: $("#ajax-input").val(),
+            },
+            function(data) {
+                $(".ajax-output").html(data.output);
+            }
+        );
+    });
+});
+</pre>
+
+h4. Django/Python
+
+<pre>
+# urls.py
+urlpatterns = patterns('myapp.views',
+    url(r'^ajax_call/$', 'ajax_call', name='ajax-call')
+)
+</pre>
+
+<pre>
+# views.py
+from django.utils import simplejson
+
+def ajax_call(request):
+    ajax_input = request.GET.get('ajax_input', '')
+    if ajax_input:
+        data = {'output': 'success'}
+    else:
+        data = {'output': 'failure'}
+    return HttpResponse(simplejson.dumps(data), mimetype="application/javascript")
+</pre>
