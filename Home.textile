@@ -6,6 +6,10 @@ h3. Database
 
 # [[PostgreSQL]]
 
+h3. OS
+
+# [[Ubuntu]]
+
 h3. Web Frameworks
 
 # [[Rails]]
