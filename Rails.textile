@@ -27,3 +27,5 @@ Alternatively, just start a new project with your current version of Rails and c
 <pre>rake test:units TEST=test/unit/your_model_test.rb</pre>
 # Check for pending migrations:
 <pre>rake db:abort_if_pending_migrations</pre>
+# Generate a migration stub file:
+<pre>rails generate migration AddCityToPerson</pre>
