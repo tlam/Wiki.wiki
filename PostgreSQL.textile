@@ -1,4 +1,9 @@
-From a psql shell:
+h3. Configuration:
+
+# Start a postgres server:
+<pre><code>sudo postgresql start</code></pre>
+
+h3. From a psql shell:
 
 # List databases: 
 <pre><code>\l</code></pre>
@@ -8,3 +13,5 @@ From a psql shell:
 <pre><code>\d</code></pre>
 # Show table columns:
 <pre><code>\d table_name</code></pre>
+
+"Reference":http://www.yolinux.com/TUTORIALS/LinuxTutorialPostgreSQL.html
