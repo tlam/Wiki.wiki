@@ -15,8 +15,9 @@ h3. Platforms
 
 # [[Heroku]]
 
-h3. Web Frameworks
+h3. Frameworks
 
 # [[Django]]
+# [[jQuery]]
 # [[Rails]]
 # [[Rails 3 Authentication]]
