@@ -1,14 +1,14 @@
 h1. Rails 3
 
-# Starts a new project
-<pre>
+# Starts a new project:
+<pre><code>
 rails project -d postgresql
-</pre>
+</code></pre>
 # Configure your database connection settings, edit:
-<pre>
+<pre><code>
 project/config/database.yml
-</pre>
+</code></pre>
 # Create your database:
-<pre>
+<pre><code>
 rake db:create
-</pre>
+</code></pre>
