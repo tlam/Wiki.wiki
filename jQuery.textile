@@ -1,0 +1,3 @@
+# html output and fadeIn
+<pre><code>$(".ajax-output").hide().html("Some output").fadeIn("slow");
+</code></pre>
