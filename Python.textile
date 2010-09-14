@@ -7,6 +7,11 @@ unicodedata.name(u'\u00a9')
 <pre><code>if 'Hi' in 'Hi There':
     print 'Success!'
 </code></pre>
+# gaierror
+<pre><code>
+socket.gaierror: [Errno -2] Name or service not known
+</code></pre>
+Make sure that your ethernet or wireless is connected to the network or internet.
 
 h3. PyFlakes
 
