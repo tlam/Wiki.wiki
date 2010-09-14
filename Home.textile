@@ -1,3 +1,5 @@
+[[Frequently Used Commands]]
+
 h3. Language
 
 # [[Python]]
