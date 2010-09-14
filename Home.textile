@@ -12,4 +12,5 @@ h3. OS
 
 h3. Web Frameworks
 
+# [[Django]]
 # [[Rails]]
