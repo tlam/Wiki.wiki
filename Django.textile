@@ -109,3 +109,20 @@ CACHE_BACKEND = 'dummy:///'
 
 The above is then invoked whenever a test is run:
 <pre>python manage.py test my_app --settings=test_settings</pre>
+
+h2. Displaying links from @ModelMultipleChoiceField@ items:
+
+<pre>
+from django.utils.safestring import mark_safe
+
+
+class MyForm(forms.Form):
+    users = forms.ModelMultipleChoiceField(queryset=User.objects.all(), 
+        widget=forms.CheckboxSelectMultiple())
+
+    def __init__(self, *args, **kwargs):
+        super(MyForm, self).__init__(*args, **kwargs)
+        self.fields['users'].label_from_instance = lambda obj: mark_safe(
+            '<a href="%s">%s</a>' % (obj.get_absolute_url(), obj)
+        )
+</pre>
