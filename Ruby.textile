@@ -6,3 +6,5 @@ h2. RVM
 <pre>rvm update</pre>
 # Install Ruby 1.9.2 (You might need the latest rvm to get the most up to date Ruby version)
 <pre>rvm install 1.9.2</pre>
+# Set rvm to 1.9.2
+<pre>rvm 1.9.2</pre>
