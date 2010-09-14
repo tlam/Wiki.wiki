@@ -6,17 +6,73 @@ h3. Install
 h3. Rails 3
 
 If you have been playing with Rails 3 since beta 1, you might want to check your @~/rails_project/Gemfile@ to make sure it's using the proper beta version.  For instance, if you currently have Rails beta 3 installed but developed a Rails 3 project from the first beta, you might change the following line in your @Gemfile@ from:
-<pre><code>gem "rails", "3.0.0.beta"</code></pre> to <pre><code>gem "rails", "3.0.0.beta3"</code></pre>
+<pre>gem "rails", "3.0.0.beta"</pre> to <pre>gem "rails", "3.0.0.beta3"</pre>
 
 Alternatively, just start a new project with your current version of Rails and check the content of the newly generated @Gemfile@,
 
 # Starts a new project:
-<pre><code>rails project -d postgresql</code></pre>
+<pre>rails project -d postgresql</pre>
 # Configure your database connection settings, edit:
-<pre><code>project/config/database.yml</code></pre>
+<pre>project/config/database.yml</pre>
 # Create your database:
-<pre><code>rake db:create</code></pre>
+<pre>rake db:create</pre>
 # Generate controller:
-<pre><code>rails generate controller home index</code></pre>
+<pre>rails generate controller home index</pre>
 # Scaffold:
-<pre><code>rails generate scaffold Post name:string title:string content:text</pre></code>
+<pre>rails generate scaffold Post name:string title:string content:text</code>
+
+h3. Generic Authentication
+
+1) Scaffold the User
+<pre>rails generate scaffold User name:string hashed_password:string salt:string</pre>
+2) Create @app/controllers/admin_controller.rb@
+
+<pre>
+class AdminController < ApplicationController
+  before_filter :authenticate, :except => :login
+
+  def login
+    session[:user_id] = nil
+    if request.post?
+      user = User.authenticate(params[:name], params[:password])
+      if user
+        session[:user_id] = user.id
+        uri = session[:original_uri]
+        session[:original_uri] = nil
+        redirect_to(uri || { :action => 'index' })
+      else
+        flash.now[:notice] = 'Invalid user/password combination'
+      end
+    end
+  end
+
+  def logout
+    session[:user_id] = :logged_out
+    flash[:notice] = "Logged out"
+    redirect_to(:action => "login")
+  end
+
+  def index
+  end
+
+end
+</pre>
+
+3) Add the following to @app/controllers/application_controller.rb@
+
+<pre>
+class ApplicationController < ActionController::Base
+  before_filter :authenticate, :except => [:index, :show]
+  protect_from_forgery
+
+protected
+  def authenticate
+    unless User.find_by_id(session[:user_id])
+      session[:original_uri] = request.request_uri
+      flash[:notice] = 'Please log in'
+      redirect_to :controller => 'admin', :action => 'login'
+    end
+  end
+
+end
+</pre>
