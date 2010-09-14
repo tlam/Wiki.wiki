@@ -1,0 +1,55 @@
+h3. Generic Authentication
+
+1) Scaffold the User
+<pre>rails generate scaffold User name:string hashed_password:string salt:string</pre>
+2) Create @app/controllers/admin_controller.rb@
+
+<pre>
+class AdminController < ApplicationController
+  before_filter :authenticate, :except => :login
+
+  def login
+    session[:user_id] = nil
+    if request.post?
+      user = User.authenticate(params[:name], params[:password])
+      if user
+        session[:user_id] = user.id
+        uri = session[:original_uri]
+        session[:original_uri] = nil
+        redirect_to(uri || { :action => 'index' })
+      else
+        flash.now[:notice] = 'Invalid user/password combination'
+      end
+    end
+  end
+
+  def logout
+    session[:user_id] = :logged_out
+    flash[:notice] = "Logged out"
+    redirect_to(:action => "login")
+  end
+
+  def index
+  end
+
+end
+</pre>
+
+3) Add the following to @app/controllers/application_controller.rb@
+
+<pre>
+class ApplicationController < ActionController::Base
+  before_filter :authenticate, :except => [:index, :show]
+  protect_from_forgery
+
+protected
+  def authenticate
+    unless User.find_by_id(session[:user_id])
+      session[:original_uri] = request.request_uri
+      flash[:notice] = 'Please log in'
+      redirect_to :controller => 'admin', :action => 'login'
+    end
+  end
+
+end
+</pre>
