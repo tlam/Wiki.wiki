@@ -15,6 +15,10 @@ reload(test)
 </code></pre>
 # From there on, apply changes to your @test.py@ file and run @reload(test)@ from the shell to see your latest changes
 
+h3. Accessing models from another Django project
+
+Django 1.2+ is required for multiple db connections.  Re-using models from another Django project can be challenging if the model code is tightly couple to the other project and external dependencies.  The best way to share models across Django projects is to create an abstract model ( need to test that )
+
 h3. AJAX
 
 h4. html
