@@ -5,6 +5,8 @@
 # Testing a new domain name
 In @/etc/hosts@, set the server's IP to the new domain name:
 <pre>xx.xxx.xx.xx  my-new-domain-name.com</pre>
+# Delete files older than 5 days
+<pre>find . -name "*.css" -mtime +5 -delete</pre>
 
 h3. vi
 
