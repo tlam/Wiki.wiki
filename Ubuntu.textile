@@ -8,6 +8,8 @@ h3. 10.04 Lucid
 <pre>apt-get dist-upgrade</pre>
 # Restart GUI from the CLI:
 <pre>sudo /etc/init.d/gdm restart</pre>
+# Install a @.deb@ file
+<pre>sudo dpkg -i rabbitmq-server_2.1.0-1_all.deb</pre>
 
 h3. Guest VM
 
