@@ -1,6 +1,13 @@
 # html output and fadeIn
 <pre><code>$(".ajax-output").hide().html("Some output").fadeIn("slow");
 </code></pre>
+# Prevent further processing of @live@ or @delegate@, add @return false@:
+<pre><code>
+$("table").delegate("td", "hover", function(){
+    $(this).toggleClass("hover");
+    return false;
+});
+</code></pre>
 
 h3. Tabs
 
