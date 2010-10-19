@@ -38,6 +38,11 @@ source /usr/local/bin/virtualenvwrapper.sh</code></pre>
 # Create your @dev@ environment:
 <pre>mkvirtualenv dev</pre>
 
+h3. pip
+
+# Install @requirements.txt@
+<pre><code>pip install -r requirements.txt</code></pre>
+
 h3. PyFlakes
 
 PyFlakes is a great tool to clean up your code but it has some options lacking such as ignoring certain folders or warnings.
