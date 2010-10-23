@@ -13,5 +13,7 @@ h3. From a psql shell:
 <pre><code>\d</code></pre>
 # Show table columns:
 <pre><code>\d table_name</code></pre>
+# Restoring a dump, pass the database name and dump filename
+<pre><code>psql local_database_dev < dump.sql</pre></code>
 
 "Reference":http://www.yolinux.com/TUTORIALS/LinuxTutorialPostgreSQL.html
