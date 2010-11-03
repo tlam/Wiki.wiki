@@ -10,6 +10,8 @@ h3. 10.04 Lucid
 <pre>sudo /etc/init.d/gdm restart</pre>
 # Install a @.deb@ file
 <pre>sudo dpkg -i rabbitmq-server_2.1.0-1_all.deb</pre>
+# VM not on the network
+[[http://www.howtogeek.com/wiki/Fixing_%22Failed_to_bring_up_eth0%22_in_Ubuntu_Virtual_Machine]]
 
 h3. Guest VM
 
