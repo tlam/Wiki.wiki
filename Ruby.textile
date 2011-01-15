@@ -8,3 +8,5 @@ h2. RVM
 <pre>rvm install 1.9.2</pre>
 # Set rvm to 1.9.2
 <pre>rvm 1.9.2</pre>
+# Set default ruby in rvm
+<pre>rvm --default 1.9.2</pre>
