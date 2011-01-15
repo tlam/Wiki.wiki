@@ -12,3 +12,8 @@ h3. vi
 
 # Delete all lines with keywords:
 <pre>g/somekeywords/d</pre>
+
+h3. git
+
+# Remove file from index
+<pre>git rm --cached indexed_file</pre>
