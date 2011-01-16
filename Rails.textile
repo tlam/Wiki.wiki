@@ -29,5 +29,7 @@ Alternatively, just start a new project with your current version of Rails and c
 <pre>rake db:abort_if_pending_migrations</pre>
 # Generate a migration stub file:
 <pre>rails generate migration AddCityToPerson</pre>
-# Load fixtures:
-<pre>rake db:fixtures:load test/fixtures/your_fix.yml</pre>
+# Load all fixtures:
+<pre>rake db:fixtures:load</pre>
+# Load a specific fixture
+<pre>rake db:fixtures:load FIXTURES=your_fix.yml</pre>
