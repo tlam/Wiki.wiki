@@ -22,3 +22,11 @@ h3. Guest VM
 <pre>/etc/init.d/vmware-tools start</pre>
 # Run VMware tools as a service:
 <pre>sudo service vmware-tools start</pre>
+
+h3. Generating CSR
+
+Generate an insecure key with a 2048-bit key length:
+<pre>openssl genrsa -out server.key 2048</pre>
+
+Create a CSR:
+<pre>openssl req -new -key server.key -out server.csr</pre>
