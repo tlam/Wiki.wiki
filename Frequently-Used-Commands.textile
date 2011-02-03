@@ -18,5 +18,7 @@ h3. vi
 
 h3. git
 
+"More commands":http://help.github.com/git-cheat-sheets/
+
 # Remove file from index
 <pre>git rm --cached indexed_file</pre>
