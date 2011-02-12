@@ -4,6 +4,14 @@ if [ -d /home/tlam/android-sdk-linux_x86/tools ] ; then
     PATH=/home/tlam/android-sdk-linux_x86/tools:"${PATH}"
 fi
 </pre>    
-1. Update android from the terminal: <pre>
+1. Update android from the terminal, this should update your android targets: <pre>
 android update sdk --no-ui
+</pre>
+1. Add the platform-tools to your PATH <pre>
+if [ -d /home/tlam/android-sdk-linux_x86/platform-tools ] ; then
+    PATH=/home/tlam/android-sdk-linux_x86/platform-tools:"${PATH}"
+fi
+</pre>
+1. List all your android targets: <pre>
+android list targets
 </pre>
