@@ -17,3 +17,4 @@ fi
 1. List all your android targets: <pre>
 android list targets
 </pre>
+1. Create a new AVD, from the `android` GUI, select `Virtual Devices` from the left panel and click on `New...`
