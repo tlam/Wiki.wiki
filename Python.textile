@@ -1,12 +1,14 @@
 # Check a unicode name 
-<pre><code>import unicodedata
+```python
+import unicodedata
 unicodedata.name(u'\u00c3')
 unicodedata.name(u'\u00a9')
-</code></pre>
+```
 # Check substring in string
-<pre><code>if 'Hi' in 'Hi There':
+```python
+if 'Hi' in 'Hi There':
     print 'Success!'
-</code></pre>
+```
 # gaierror
 <pre><code>socket.gaierror: [Errno -2] Name or service not known
 </code></pre>
