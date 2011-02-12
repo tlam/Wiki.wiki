@@ -10,12 +10,12 @@ if 'Hi' in 'Hi There':
     print 'Success!'
 ```
 # gaierror
-<pre><code>socket.gaierror: [Errno -2] Name or service not known
-</code></pre>
+```python
+socket.gaierror: [Errno -2] Name or service not known
+```
 Make sure that your ethernet or wireless is connected to the network or internet.
 # Tracing a script
-<pre><code>python -m trace --trace test.py
-</code></pre>
+<pre>python -m trace --trace test.py</pre>
 
 h3. easy_install
 
