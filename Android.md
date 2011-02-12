@@ -24,3 +24,6 @@ fi
 android list targets
 </pre>
 1. Create a new AVD, from the `android` GUI, select `Virtual Devices` from the left panel and click on `New...`
+1. Build command from the project folder: <pre>
+ant install
+</pre>
