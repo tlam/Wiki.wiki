@@ -15,6 +15,7 @@ h3. OS
 
 h3. Platforms
 
+# [[Android]]
 # [[Apache]]
 # [[Heroku]]
 
