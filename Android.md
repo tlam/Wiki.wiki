@@ -7,6 +7,8 @@ fi
 1. Update android from the terminal, this should update your android targets: <pre>
 android update sdk --no-ui
 </pre>
+1. The above operation takes a while to run, alternatively, open the android GUI by running `android` at the terminal
+1. Select Available packages on the left panel and select the latest android SDK
 1. Add the platform-tools to your PATH <pre>
 if [ -d /home/tlam/android-sdk-linux_x86/platform-tools ] ; then
     PATH=/home/tlam/android-sdk-linux_x86/platform-tools:"${PATH}"
