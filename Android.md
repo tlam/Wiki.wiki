@@ -1,3 +1,9 @@
+### Pre-requisites
+
+* JAVA JDK: `sudo apt-get install openjdk-6-jdk`
+
+### Setup
+
 1. Unpack the android sdk at <pre>/home/tlam/android-sdk-linux_x86</pre>
 1. Add the android tools to your PATH <pre>
 if [ -d /home/tlam/android-sdk-linux_x86/tools ] ; then
