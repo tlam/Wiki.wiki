@@ -33,9 +33,9 @@ emulator -avd linux_avd
 1. From a new shell, install the apk: <pre>
 adb install HelloAndroid/bin/HelloAndroid-debug.apk
 </pre>
-1. If you want to reload the android app: <pre>
+1. Remounting the adb: <pre>
 adb remount
-adb install HelloAndroid/bin/HelloAndroid-debug.apk
 </pre>
+1. From there, it should be possible to make changes to your app and after running `ant install`, the app should be reloaded in the emulator.
 
 _Note: After launching the emulator, wait till the android screen shows up._
