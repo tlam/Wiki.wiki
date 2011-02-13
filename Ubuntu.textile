@@ -13,6 +13,8 @@ h3. 10.04 Lucid
 # VM not on the network
 [[http://www.howtogeek.com/wiki/Fixing_%22Failed_to_bring_up_eth0%22_in_Ubuntu_Virtual_Machine]]
 Check the available eth# in with @ifconfig -a@ and use that eth# in the networking file.
+# X session error log:
+<pre>/home/tlam/.xsession-errors</pre>
 
 h3. VPN
 
