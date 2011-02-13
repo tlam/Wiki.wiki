@@ -27,3 +27,15 @@ android list targets
 1. Build command from the project folder: <pre>
 ant install
 </pre>
+1. Run the emulator in one shell: <pre>
+emulator -avd linux_avd
+</pre>
+1. From a new shell, install the apk: <pre>
+adb install HelloAndroid/bin/HelloAndroid-debug.apk
+</pre>
+1. If you want to reload the android app: <pre>
+adb remount
+adb install HelloAndroid/bin/HelloAndroid-debug.apk
+</pre>
+
+_Note: After launching the emulator, wait till the android screen shows up._
