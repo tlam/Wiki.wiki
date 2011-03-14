@@ -3,7 +3,17 @@
 </code></pre>
 # Returning JSON from AJAX calls:
 Use double quotes instead of single quotes when returning the data:
-<pre><code>data = '{"output": "hello"}'</code></pre>
+```
+data = '{"output": "hello"}'
+```
+# Deleting and refreshing a cache manually
+* Delete the cache key form the shell:
+```
+from django.core.cache import cache
+cache.delete('some_key')
+```
+* Update the cache values again
+* Reload your apache server @sudo /etc/init.d/apache2 reload@
 
 h2. Running Django code from a script(sort of)
 
