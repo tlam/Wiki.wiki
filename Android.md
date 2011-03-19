@@ -39,3 +39,7 @@ adb remount
 1. From there, it should be possible to make changes to your app and after running `ant install`, the app should be reloaded in the emulator.
 
 _Note: After launching the emulator, wait till the android screen shows up._
+
+### Creating a new Android project
+
+[[No Eclipse|http://developer.android.com/resources/tutorials/hello-world.html#noeclipse]]
