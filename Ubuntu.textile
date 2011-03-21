@@ -42,4 +42,5 @@ h3. Setup
 
 # Install SSH
 <pre>sudo apt-get install openssh-server</pre>
-# Something
+# Upgrade current OS
+<pre>sudo apt-get update && sudo apt-get upgrade</pre>
