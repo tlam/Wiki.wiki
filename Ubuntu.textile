@@ -37,3 +37,9 @@ Generate an insecure key with a 2048-bit key length:
 Create a CSR:
 <pre>openssl req -new -key server.key -out server.csr</pre>
 References: [[http://www.geotrust.com/resources/csr/apache2.htm]]
+
+h3. Setup
+
+# Install SSH
+<pre>sudo apt-get install openssh-server</pre>
+# Something
