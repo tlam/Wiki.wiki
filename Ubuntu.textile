@@ -15,6 +15,8 @@ h3. 10.04 Lucid
 Check the available eth# in with @ifconfig -a@ and use that eth# in the networking file.
 # X session error log:
 <pre>/home/tlam/.xsession-errors</pre>
+# Private and public key generation
+[[https://help.ubuntu.com/community/SSH/OpenSSH/Keys]]
 
 h3. VPN
 
