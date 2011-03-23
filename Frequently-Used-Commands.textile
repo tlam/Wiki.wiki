@@ -13,6 +13,8 @@ gzip my_folder.tar</pre>
 # Changing default subversion user
 ** Remove the file containing the current user from @.subversion/auth/svn.simple@
 ** Run an svn up and specify the new username
+# Search for a keyword in specific files
+<pre>find . -name "*.py" -print | xargs grep "print" -n</pre>
 
 h3. vi
 
