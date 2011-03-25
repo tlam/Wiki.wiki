@@ -46,3 +46,8 @@ h3. Setup
 <pre>sudo apt-get install openssh-server</pre>
 # Upgrade current OS
 <pre>sudo apt-get update && sudo apt-get upgrade</pre>
+
+h3. Email with Exim
+
+# Install exim: @sudo apt-get install exim4@
+# Configure anytime: @sudo dpkg-reconfigure exim4-config@
