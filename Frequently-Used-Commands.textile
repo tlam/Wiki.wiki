@@ -15,6 +15,8 @@ gzip my_folder.tar</pre>
 ** Run an svn up and specify the new username
 # Search for a keyword in specific files
 <pre>find . -name "*.py" -print | xargs grep "print" -n</pre>
+# Top
+The three load-average values in the first line of top output are the 1-minute, 5-minute and 15-minute average.
 
 h3. vi
 
