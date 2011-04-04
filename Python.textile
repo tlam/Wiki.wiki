@@ -37,6 +37,8 @@ source /usr/local/bin/virtualenvwrapper.sh</code></pre>
 # Create @$HOME/.virtualenvs@
 # Create your @dev@ environment:
 <pre>mkvirtualenv dev</pre>
+# Alternate way to activate
+<pre>source .virtualenvs/django/bin/activate</pre>
 
 h3. pip
 
