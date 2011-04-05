@@ -29,3 +29,15 @@ h3. git
 
 # Remove file from index
 <pre>git rm --cached indexed_file</pre>
+
+h3. Apache
+
+<pre>
+Could not reliably determine the server's fully qualified domain name, using 127.0.0.1 for ServerName
+</pre>
+
+Assuming your server has hostname `lnx-something` and IP `a.b.c.d`, add the following line in `/etc/hosts`:
+
+<pre>
+a.b.c.d lnx-something
+</pre>
