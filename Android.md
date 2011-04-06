@@ -33,6 +33,10 @@
 
 _Note: After launching the emulator, wait till the android screen shows up._
 
+### Debugging from the shell
+
+        adb logcat
+
 ### Updating an existing Android project and generate build.xml with ant
     android update project --name <project_name> --target <target_ID> --path <path_to_your_project>
 
