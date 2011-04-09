@@ -4,8 +4,10 @@
 
 ### Setup
 
-1. Unpack the android sdk at 
+1. Unpack the android sdk at
+
         /home/tlam/android-sdk-linux_x86
+
 1. Add the android tools to your PATH
         if [ -d /home/tlam/android-sdk-linux_x86/tools ] ; then
             PATH=/home/tlam/android-sdk-linux_x86/tools:"${PATH}"
