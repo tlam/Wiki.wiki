@@ -30,6 +30,11 @@ h3. git
 # Remove file from index
 <pre>git rm --cached indexed_file</pre>
 
+# Cloning from remote ssh with a specific port 1234
+<pre>
+git clone ssh://username@10.123.45.67:1234/home/username/project
+</pre>
+
 h3. Apache
 
 <pre>
