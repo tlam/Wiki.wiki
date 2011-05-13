@@ -33,3 +33,5 @@ Alternatively, just start a new project with your current version of Rails and c
 <pre>rake db:fixtures:load</pre>
 # Load a specific fixture
 <pre>rake db:fixtures:load FIXTURES=your_fix.yml</pre>
+# View all routes
+<pre>rake routes</pre>
