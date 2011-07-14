@@ -20,6 +20,13 @@ The three load-average values in the first line of top output are the 1-minute, 
 
 h3. vi
 
+# .vimrc
+
+bc. set tabstop=4
+set shiftwidth=4
+set expandtab
+set autoindent
+
 # Delete all lines with keywords:
 <pre>g/somekeywords/d</pre>
 
