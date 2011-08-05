@@ -16,12 +16,13 @@ In @/etc/hosts@, set the server's IP to the new domain name:
         tar -cvf my_folder.tar my_folder/
         gzip my_folder.tar
 1. Changing default subversion user
-** Remove the file containing the current user from @.subversion/auth/svn.simple@
-** Run an svn up and specify the new username
+ * Remove the file containing the current user from @.subversion/auth/svn.simple@
+ * Run an svn up and specify the new username
 1. Search for a keyword in specific files
 
         find . -name "*.py" -print | xargs grep "print" -n
 1. Top
+
 The three load-average values in the first line of top output are the 1-minute, 5-minute and 15-minute average.
 
 ### vi
@@ -41,19 +42,18 @@ The three load-average values in the first line of top output are the 1-minute, 
 
 "More commands":http://help.github.com/git-cheat-sheets/
 
-# Remove file from index
-<pre>git rm --cached indexed_file</pre>
-# Cloning from remote ssh with a specific port 1234
-<pre>git clone ssh://username@10.123.45.67:1234/home/username/project</pre>
+1. Remove file from index
 
-h3. Apache
+        git rm --cached indexed_file
+1. Cloning from remote ssh with a specific port 1234
 
-<pre>
+       git clone ssh://username@10.123.45.67:1234/home/username/project
+
+### Apache
+
 Could not reliably determine the server's fully qualified domain name, using 127.0.0.1 for ServerName
-</pre>
+
 
 Assuming your server has hostname `lnx-something` and IP `a.b.c.d`, add the following line in `/etc/hosts`:
 
-<pre>
-a.b.c.d lnx-something
-</pre>
+        a.b.c.d lnx-something
