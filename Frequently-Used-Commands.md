@@ -1,36 +1,43 @@
-# Grepping multiple keywords(CRITICAL, ERROR or WARNING) from a file:
-<pre>grep -E "CRITICAL|ERROR|WARNING" log.txt</pre>
-# Remove all files of a specific extension:
-<pre>find . -name "*.pyc" | xargs rm</pre>
-# Testing a new domain name
+1. Grepping multiple keywords(CRITICAL, ERROR or WARNING) from a file:
+
+        grep -E "CRITICAL|ERROR|WARNING" log.txt
+1. Remove all files of a specific extension:
+
+        find . -name "*.pyc" | xargs rm
+1. Testing a new domain name
 In @/etc/hosts@, set the server's IP to the new domain name:
-<pre>xx.xxx.xx.xx  my-new-domain-name.com</pre>
-# Delete files older than 5 days
-<pre>find . -name "*.css" -mtime +5 -delete</pre>
-# Tar and gzip a folder
-<pre>tar -cvf my_folder.tar my_folder/
-gzip my_folder.tar</pre>
-# Changing default subversion user
+
+        xx.xxx.xx.xx  my-new-domain-name.com
+1. Delete files older than 5 days
+
+        find . -name "*.css" -mtime +5 -delete
+1. Tar and gzip a folder
+
+        tar -cvf my_folder.tar my_folder/
+        gzip my_folder.tar
+1. Changing default subversion user
 ** Remove the file containing the current user from @.subversion/auth/svn.simple@
 ** Run an svn up and specify the new username
-# Search for a keyword in specific files
-<pre>find . -name "*.py" -print | xargs grep "print" -n</pre>
-# Top
+1. Search for a keyword in specific files
+
+        find . -name "*.py" -print | xargs grep "print" -n
+1. Top
 The three load-average values in the first line of top output are the 1-minute, 5-minute and 15-minute average.
 
-h3. vi
+### vi
 
-# .vimrc
+1. .vimrc
 
-bc. set tabstop=4
-set shiftwidth=4
-set expandtab
-set autoindent
+        bc. set tabstop=4
+        set shiftwidth=4
+        set expandtab
+        set autoindent
 
-# Delete all lines with keywords:
-<pre>g/somekeywords/d</pre>
+1. Delete all lines with keywords:
 
-h3. git
+        g/somekeywords/d
+
+### git
 
 "More commands":http://help.github.com/git-cheat-sheets/
 
