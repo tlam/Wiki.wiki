@@ -101,33 +101,29 @@ def ajax_call(request):
     return HttpResponse(simplejson.dumps(data), mimetype="application/javascript")
 </pre>
 
-h2. A test settings
+## A test settings
 
-Sometimes, there are development settings variable that are not compatible while running Django tests.  This situation can be remedied by creating a @test_settings.py@ file within your Django project directory:
+Sometimes, there are development settings variable that are not compatible while running Django tests.  This situation can be remedied by creating a `test_settings.py` file within your Django project directory:
 
-<pre>
-# test_settings.py
-from settings import *
+    # test_settings.py
+    from settings import *
 
-CACHE_BACKEND = 'dummy:///'
-</pre>
+    CACHE_BACKEND = 'dummy:///'
 
 The above is then invoked whenever a test is run:
-<pre>python manage.py test my_app --settings=test_settings</pre>
 
-h2. Displaying links from @ModelMultipleChoiceField@ items:
+    python manage.py test my_app --settings=test_settings
 
-<pre>
-from django.utils.safestring import mark_safe
+### Displaying links from `ModelMultipleChoiceField` items:
 
+    from django.utils.safestring import mark_safe
 
-class MyForm(forms.Form):
-    users = forms.ModelMultipleChoiceField(queryset=User.objects.all(), 
-        widget=forms.CheckboxSelectMultiple())
+    class MyForm(forms.Form):
+        users = forms.ModelMultipleChoiceField(queryset=User.objects.all(), 
+            widget=forms.CheckboxSelectMultiple())
 
-    def __init__(self, *args, **kwargs):
-        super(MyForm, self).__init__(*args, **kwargs)
-        self.fields['users'].label_from_instance = lambda obj: mark_safe(
-            '<a href="%s">%s</a>' % (obj.get_absolute_url(), obj)
-        )
-</pre>
+        def __init__(self, *args, **kwargs):
+            super(MyForm, self).__init__(*args, **kwargs)
+            self.fields['users'].label_from_instance = lambda obj: mark_safe(
+                '<a href="%s">%s</a>' % (obj.get_absolute_url(), obj)
+            )
