@@ -27,25 +27,24 @@ Use double quotes instead of single quotes when returning the data:
         reload(test)
 1. From there on, apply changes to your `test.py` file and run `reload(test)` from the shell to see your latest changes
 
-h2. Accessing models from another Django project
+### Accessing models from another Django project
 
 Pre-conditions:
-# You want to use existing models and data from another Django project
-# You are using Django 1.2 +
+1. You want to use existing models and data from another Django project
+1. You are using Django 1.2 +
 
 This does not apply to shared Django apps.  Re-using models from another Django project can be challenging if the model code is tightly couple to the other project and external dependencies.  The best way to share models across multiple Django projects is to create an abstract model with the bare minimum of code.  Make sure only Django libraries are imported:
 
-<pre>
-# sharings/abstract_models.py
-from django.db import models
 
-class AbstractShare(models.Model):
-    name = models.CharField(max_length=100)
+    # sharings/abstract_models.py
+    from django.db import models
 
-    class Meta:
-        abstract = True
-        db_table = 'sharings_share'
-</pre>
+    class AbstractShare(models.Model):
+        name = models.CharField(max_length=100)
+
+        class Meta:
+            abstract = True
+            db_table = 'sharings_share'
 
 <pre>
 # sharings/models.py
@@ -56,44 +55,38 @@ from sharings.abstract_models import AbstractSharing
 class Share(AbstractSharing):
     pass
 </pre>
+`db_table` is the table name of the model that will actually be created.
 
-@db_table@ is the table name of the model that will actually be created.
+## AJAX
 
-h2. AJAX
+### html
 
-h4. html
+    <input type="text" id="ajax-input" value="AJAX Input" />
+    <input type="button" id="update" value="Update" />
+    <div class="ajax-output"></div>
 
-<pre>
-<input type="text" id="ajax-input" value="AJAX Input" />
-<input type="button" id="update" value="Update" />
-<div class="ajax-output"></div>
-</pre>
 
-h4. jQuery
+### jQuery
 
-<pre>
-$(document).ready(function() {
-    $("#update").click(function() {
-        $.getJSON("/ajax_call/",
-            {
-                ajax_input: $("#ajax-input").val(),
-            },
-            function(data) {
-                $(".ajax-output").html(data.output);
-            }
-        );
+    $(document).ready(function() {
+        $("#update").click(function() {
+            $.getJSON("/ajax_call/",
+                {
+                    ajax_input: $("#ajax-input").val(),
+                },
+                function(data) {
+                    $(".ajax-output").html(data.output);
+                }
+            );
+        });
     });
-});
-</pre>
 
-h4. Django/Python
+### Django/Python
 
-<pre>
-# urls.py
-urlpatterns = patterns('myapp.views',
-    url(r'^ajax_call/$', 'ajax_call', name='ajax-call')
-)
-</pre>
+    # urls.py
+    urlpatterns = patterns('myapp.views',
+        url(r'^ajax_call/$', 'ajax_call', name='ajax-call')
+    )
 
 <pre>
 # views.py
