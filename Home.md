@@ -1,0 +1,22 @@
+## Frequently Used Commands
+
+### Language
+1. [[Python]]
+1. [[Ruby]]
+
+### Database
+1. [[PostgreSQL]]
+
+### OS
+1. [[Ubuntu]]
+
+### Platforms
+1. [[Android]]
+1. [[Apache]]
+1. [[Heroku]]
+
+### Frameworks
+1. [[Django]]
+1. [[jQuery]]
+1. [[Rails]]
+1. [[Rails 3 Authentication]]
