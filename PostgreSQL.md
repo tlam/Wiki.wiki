@@ -1,0 +1,25 @@
+### Configuration:
+
+1. Start a postgres server:
+
+        sudo postgresql start
+
+### From a psql shell:
+
+1. List databases: 
+
+        \l
+1. Connect to a database:
+
+        \c database_name
+1. List tables in a database:
+
+        \d
+1. Show table columns:
+
+        \d table_name</code></pre>
+1. Restoring a dump, pass the database name and dump filename
+
+        psql local_database_dev < dump.sql
+
+[Reference](http://www.yolinux.com/TUTORIALS/LinuxTutorialPostgreSQL.html)
