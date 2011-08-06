@@ -1,33 +1,31 @@
-# Display non field errors, in the template:
-<pre><code>{{ form.non_field_errors }}
-</code></pre>
-# Returning JSON from AJAX calls:
+1. Display non field errors, in the template:
+
+        {{ form.non_field_errors }}
+1. Returning JSON from AJAX calls:
 Use double quotes instead of single quotes when returning the data:
-```
-data = '{"output": "hello"}'
-```
-# Deleting and refreshing a cache manually
-* Delete the cache key form the shell:
-```
-from django.core.cache import cache
-cache.delete('some_key')
-```
-* Update the cache values again
-* Reload your apache server @sudo /etc/init.d/apache2 reload@
-# Displaying deprecated warnings
-```
-python -Wd manage.py runserver 0.0.0.0:8000
-```
 
-h2. Running Django code from a script(sort of)
+        data = '{"output": "hello"}'
+1. Deleting and refreshing a cache manually
+    * Delete the cache key form the shell:
 
-# Create a @test.py@ script at the Django project level
-# Run your django shell: @python manage.py shell@
-# Enter the following:
-<pre><code>import test
-reload(test)
-</code></pre>
-# From there on, apply changes to your @test.py@ file and run @reload(test)@ from the shell to see your latest changes
+            from django.core.cache import cache
+            cache.delete('some_key')
+
+    * Update the cache values again
+    * Reload your apache server `sudo /etc/init.d/apache2 reload`
+    * Displaying deprecated warnings
+
+            python -Wd manage.py runserver 0.0.0.0:8000
+
+### Running Django code from a script(sort of)
+
+1. Create a `test.py` script at the Django project level
+1. Run your django shell: `python manage.py shell`
+1. Enter the following:
+
+        import test
+        reload(test)
+1. From there on, apply changes to your `test.py` file and run `reload(test)` from the shell to see your latest changes
 
 h2. Accessing models from another Django project
 
