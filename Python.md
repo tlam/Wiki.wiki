@@ -1,0 +1,59 @@
+1. Check a unicode name 
+
+        import unicodedata
+        unicodedata.name(u'\u00c3')
+        unicodedata.name(u'\u00a9')
+1. Check substring in string
+
+        if 'Hi' in 'Hi There':
+            print 'Success!'
+
+1. gaierror
+
+        socket.gaierror: [Errno -2] Name or service not known
+Make sure that your ethernet or wireless is connected to the network or internet.
+1. Tracing a script
+
+        python -m trace --trace test.py
+1. Profile module not present
+
+        sudo apt-get install python-profiler
+
+## easy_install
+
+### Configure and Install easy_install for Python 2.7
+
+1. After installing Python 2.7, run the [script](http://peak.telecommunity.com/dist/ez_setup.py)
+1. `easy_install-2.7` should become available and @easy_install@ should default to the 2.7 version
+
+### Commands
+
+1. Install into a specific python version
+
+        easy_install-2.6 south
+
+## virtualenv
+
+1. `sudo easy_install virtualenv`
+1. `sudo pip install virtualenvwrapper`
+1. Update your environment with the following, `.bashrc` or `.bash_profile`:
+
+        export WORKON_HOME=$HOME/.virtualenvs
+        source /usr/local/bin/virtualenvwrapper.sh
+1. Create `$HOME/.virtualenvs`
+1. Create your `dev` environment:
+
+        mkvirtualenv dev
+1. Alternate way to activate
+
+        source .virtualenvs/django/bin/activate
+
+## pip
+
+1. Install `requirements.txt`
+
+        pip install -r requirements.txt
+
+## PyFlakes
+
+PyFlakes is a great tool to clean up your code but it has some options lacking such as ignoring certain folders or warnings.
