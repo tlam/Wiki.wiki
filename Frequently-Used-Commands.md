@@ -11,6 +11,9 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 1. Delete files older than 5 days
 
         find . -name "*.css" -mtime +5 -delete
+1. Find for a specific pattern(`Country`) in a file(`*.py`) and excluding searching in a specific folder(`migrations`)
+
+        find . -name "*migrations*" -prune -o -name "*.py" -print | xargs grep "Country"
 1. Tar and gzip a folder
 
         tar -cvf my_folder.tar my_folder/
