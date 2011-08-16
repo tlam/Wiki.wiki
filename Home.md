@@ -1,5 +1,7 @@
 ## Frequently Used Commands
 
+[[Frequently Used Commands]]
+
 ### Language
 1. [[Python]]
 1. [[Ruby]]
