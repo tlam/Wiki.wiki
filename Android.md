@@ -79,4 +79,4 @@ _Note: After launching the emulator, wait till the android screen shows up._
         </target>
 1. Run the following command to generate a report of the pmd for unused code:
 
-    ant pmd
+        ant pmd
