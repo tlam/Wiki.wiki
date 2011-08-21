@@ -80,3 +80,4 @@ _Note: After launching the emulator, wait till the android screen shows up._
 1. Run the following command to generate a report of the pmd for unused code:
 
         ant pmd
+1. You should be able to view the html report `pmd_report.html` in the base folder of your android project.
