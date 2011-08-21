@@ -53,3 +53,30 @@ _Note: After launching the emulator, wait till the android screen shows up._
 ### Creating a new Android project
 
 [[No Eclipse|http://developer.android.com/resources/tutorials/hello-world.html#noeclipse]]
+
+
+### Integrating pmb in ant to detect unused code
+
+1. Download the latest [[pmd binaries|http://sourceforge.net/projects/pmd/files/pmd/]]
+1. Unzip to anywhere in your file system, for instance `/home/user/pmd-4.2.5`
+1. In your `build.xml` file, add the following near the end:
+
+        <!-- Integrating pmd to detect unused code-->
+        <path id="pmd.classpath">
+            <pathelement location="${build}"/>
+            <fileset dir="/home/user/pmd-4.2.5/lib/">
+                <include name="*.jar"/>
+            </fileset>
+        </path>
+        <taskdef name="pmd" classname="net.sourceforge.pmd.ant.PMDTask" classpathref="pmd.classpath"/>
+        <target name="pmd">
+            <pmd rulesetfiles="basic,imports,unusedcode">
+                <formatter type="html" toFile="pmd_report.html" toConsole="true"/>
+                <fileset dir="src/">
+                    <include name="**/*.java"/>
+                </fileset>
+            </pmd>  
+        </target>
+1. Run the following command to generate a report of the pmd for unused code:
+
+    ant pmd
