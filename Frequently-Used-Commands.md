@@ -41,6 +41,11 @@ The three load-average values in the first line of top output are the 1-minute, 
 
         g/somekeywords/d
 
+1. Search and replace
+
+        :%s/search_string/replacement_string/g
+
+
 ### git
 
 "More commands":http://help.github.com/git-cheat-sheets/
