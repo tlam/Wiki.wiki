@@ -86,3 +86,11 @@ _Note: After launching the emulator, wait till the android screen shows up._
 ### Taking screenshot of your app
 
 Use [[ddms|http://www.addictivetips.com/mobile/how-to-take-screenshots-of-android-device/]]
+
+### Allowing an app to browse folder on Nexus S
+
+1. Go to `Manage Apps`
+1. Click on the app
+1. Click on `Move to USB storage`
+
+You should not be able to browse the root folder that you seen when you connect your Nexus S to your computer.
