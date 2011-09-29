@@ -50,7 +50,7 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 
 ### git
 
-"More commands":http://help.github.com/git-cheat-sheets/
+[More commands](http://help.github.com/git-cheat-sheets/)
 
 1. Remove file from index
 
@@ -67,3 +67,10 @@ Could not reliably determine the server's fully qualified domain name, using 127
 Assuming your server has hostname `lnx-something` and IP `a.b.c.d`, add the following line in `/etc/hosts`:
 
         a.b.c.d lnx-something
+
+### Understanding Apache, SSL, VirtualHost
+
+1. [NameBasedSSLVHosts](http://wiki.apache.org/httpd/NameBasedSSLVHosts)
+1. [CommonMisconfigurations](http://wiki.apache.org/httpd/CommonMisconfigurations)
+1. [SSL vhosts](http://httpd.apache.org/docs/2.2/ssl/ssl_faq.html#vhosts2)
+1. [NameBasedSSLVHostsWithSNI](http://wiki.apache.org/httpd/NameBasedSSLVHostsWithSNI)
