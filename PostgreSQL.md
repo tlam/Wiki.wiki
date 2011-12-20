@@ -23,3 +23,6 @@
         psql local_database_dev < dump.sql
 
 [Reference](http://www.yolinux.com/TUTORIALS/LinuxTutorialPostgreSQL.html)
+1. Check the size of a database
+
+        select pg_size_pretty(pg_database_size('dbname'));
