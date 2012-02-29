@@ -30,5 +30,9 @@
 1. `FATAL:  could not create shared memory segment: Cannot allocate memory` on OS X 10.6
 
         sudo sysctl -w kern.sysv.shmall=65536   #  Also add in /etc/sysctl.conf
+1. Slow performance on the mac, consider increasing
+
+        kern.sysv.shmmax=1610612736  # max seg size
+        kern.sysv.shmall=393216      # max total shared memory
         
 [Reference](http://www.yolinux.com/TUTORIALS/LinuxTutorialPostgreSQL.html)
