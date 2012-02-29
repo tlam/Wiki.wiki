@@ -17,12 +17,15 @@
         \d
 1. Show table columns:
 
-        \d table_name</code></pre>
+        \d table_name
 1. Restoring a dump, pass the database name and dump filename
 
         psql local_database_dev < dump.sql
 1. Check the size of a database
 
         select pg_size_pretty(pg_database_size('dbname'));
+1. Reloading after making a change to pg_hba.conf
+
+        pg_ctl reload -D /Library/PostgreSQL/9.1/data/
 
 [Reference](http://www.yolinux.com/TUTORIALS/LinuxTutorialPostgreSQL.html)
