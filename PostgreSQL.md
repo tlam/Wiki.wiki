@@ -34,5 +34,8 @@
 
         kern.sysv.shmmax=1610612736  # max seg size
         kern.sysv.shmall=393216      # max total shared memory
+1. Run SQL script in psql
+
+        \i example.sql
         
 [Reference](http://www.yolinux.com/TUTORIALS/LinuxTutorialPostgreSQL.html)
