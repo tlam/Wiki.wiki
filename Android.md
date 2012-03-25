@@ -29,7 +29,8 @@
 1. Create a new AVD, from the `android` GUI, select `Virtual Devices` from the left panel and click on `New...`
 1. Build command from the project folder:
 
-        ant install
+        ant debug install
+        ant release install
 1. Run the emulator in one shell:
 
         emulator -avd linux_avd
