@@ -6,7 +6,8 @@
 1. [[Python]]
 1. [[Ruby]]
 
-### Database
+### Storage
+1. [[MongoDB]]
 1. [[PostgreSQL]]
 
 ### OS
