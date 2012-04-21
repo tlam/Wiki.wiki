@@ -28,6 +28,9 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 
         curl http://automation.whatismyip.com/n09230945.asp
 1. Top - The three load-average values in the first line of top output are the 1-minute, 5-minute and 15-minute average.
+1. Unzip a bz2
+
+        tar -xvjpf somepackage.tar.bz2
 
 
 ### vi
