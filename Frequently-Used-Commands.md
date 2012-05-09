@@ -77,3 +77,10 @@ Assuming your server has hostname `lnx-something` and IP `a.b.c.d`, add the foll
 1. [CommonMisconfigurations](http://wiki.apache.org/httpd/CommonMisconfigurations)
 1. [SSL vhosts](http://httpd.apache.org/docs/2.2/ssl/ssl_faq.html#vhosts2)
 1. [NameBasedSSLVHostsWithSNI](http://wiki.apache.org/httpd/NameBasedSSLVHostsWithSNI)
+
+### VMWare
+
+1. A VM can made accessible to a network by:
+
+        Virtual Machine > Settings > Network
+Change the network adapter is configured to: `Connect directly to the physical network (Bridged) Using: Autodetect`
