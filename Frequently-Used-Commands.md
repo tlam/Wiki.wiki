@@ -31,7 +31,9 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 1. Unzip a bz2
 
         tar -xvjpf somepackage.tar.bz2
+1. Running memcached on Mac
 
+        memcached -d -p 11211
 
 ### vi
 
