@@ -3,6 +3,7 @@
 [[Frequently Used Commands]]
 
 ### Language
+1. [[PHP]]
 1. [[Python]]
 1. [[Ruby]]
 
