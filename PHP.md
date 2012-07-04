@@ -1,0 +1,28 @@
+# Setting up PostgreSQL on a Mac
+
+PHP 5.3.8 is installed by default on the Mac, PHP 5.3.6 source will be used to build `pgsql.so` and `pdo_pgsql.so` because of a build issue with 5.3.8.
+
+### pgsql
+
+1. Download [PHP 5.3.6](http://museum.php.net/php5/php-5.3.6.tar.gz)
+1. Go to php-5.3.6/ext/pgsql
+1. `phpize`
+1. `./configure --with-pgsql=/Library/PostgreSQL/9.1`
+1. `make` 
+1. `sudo make install`
+
+### pdo_pgsql
+
+1. Download [PHP 5.3.6](http://museum.php.net/php5/php-5.3.6.tar.gz)
+1. Go to php-5.3.6/ext/pdo_pgsql
+1. `phpize`
+1. `./configure --with-pdo_pgsql=/Library/PostgreSQL/9.1`
+1. `make` 
+1. `sudo make install`
+
+The above libraries will be copied to `/usr/lib/php/extensions/no-debug-non-zts-20090626`
+
+According to `phpinfo()`, the default `php.ini` on my mac is at `/private/etc/php.ini`.  Copy over `/private/etc/php.ini.default` to `/private/etc/php.ini` if it does not exist.  Add the following lines to `php.ini`:
+
+        extension=pgsql.so
+        extension=pdo_pgsql.so
