@@ -24,5 +24,20 @@ The above libraries will be copied to `/usr/lib/php/extensions/no-debug-non-zts-
 
 According to `phpinfo()`, the default `php.ini` on my mac is at `/private/etc/php.ini`.  Copy over `/private/etc/php.ini.default` to `/private/etc/php.ini` if it does not exist.  Add the following lines to `php.ini`:
 
-        extension=pgsql.so
-        extension=pdo_pgsql.so
+    extension=pgsql.so
+    extension=pdo_pgsql.so
+
+## Setting up Cake PHP with PostgreSQL on a Mac
+
+Ensure your `app/Config/database.php` has:
+
+    public $default = array(
+        'datasource' => 'Database/Postgres',
+        'persistent' => false,
+        'host' => 'localhost',
+        'port' => '5432',
+        'login' => 'postgres',
+        'password' => 'postgres',
+        'database' => 'gateau',
+        'prefix' => '',
+    );
