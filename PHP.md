@@ -29,6 +29,8 @@ According to `phpinfo()`, the default `php.ini` on my mac is at `/private/etc/ph
 
 ## Setting up Cake PHP with PostgreSQL on a Mac
 
+Cake PHP depends on `pdo_pgsql.so`, make sure the above were installed successfully.
+
 Ensure your `app/Config/database.php` has:
 
     public $default = array(
