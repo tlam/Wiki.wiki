@@ -1,4 +1,4 @@
-# Setting up PostgreSQL on a Mac
+## Setting up PostgreSQL on a Mac
 
 PHP 5.3.8 is installed by default on the Mac, PHP 5.3.6 source will be used to build `pgsql.so` and `pdo_pgsql.so` because of a build issue with 5.3.8.
 
