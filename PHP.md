@@ -43,3 +43,20 @@ Ensure your `app/Config/database.php` has:
         'database' => 'gateau',
         'prefix' => '',
     );
+
+## Setting up Cake PHP with PostgreSQL on a Mac
+
+On the mac, `mysql.sock` is located at `/tmp`.  In `/private/etc/php.ini`
+
+    pdo_mysql.default_socket=/tmp/mysql.sock
+
+
+    public $default = array(
+        'datasource' => 'Database/Mysql',
+        'persistent' => false,
+        'host' => 'localhost',
+        'login' => 'mysql',
+        'password' => 'mysql',
+        'database' => 'gateau',
+        'prefix' => '',
+    );
