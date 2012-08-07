@@ -34,6 +34,9 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 1. Running memcached on Mac
 
         memcached -d -p 11211
+1. Find all symlinks from the current directory:
+
+        find . -type l -exec ls -l {} \;
 
 ### vi
 
