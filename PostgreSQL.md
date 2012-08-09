@@ -37,5 +37,8 @@
 1. Run SQL script in psql
 
         \i example.sql
+1. List all table that starts with a specific prefix
+
+        SELECT tablename FROM pg_tables WHERE tablename LIKE 'product%';
         
 [Reference](http://www.yolinux.com/TUTORIALS/LinuxTutorialPostgreSQL.html)
