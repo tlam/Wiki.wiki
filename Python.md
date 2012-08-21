@@ -34,7 +34,8 @@ Make sure that your ethernet or wireless is connected to the network or internet
 
 ## virtualenv
 
-1. `sudo easy_install virtualenv`
+1. `sudo apt-get install python-pip`
+1. `sudo pip install virtualenv`
 1. `sudo pip install virtualenvwrapper`
 1. Update your environment with the following, `.bashrc` or `.bash_profile`:
 
