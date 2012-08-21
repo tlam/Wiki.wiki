@@ -54,6 +54,7 @@ Make sure that your ethernet or wireless is connected to the network or internet
 1. Install `requirements.txt`
 
         pip install -r requirements.txt
+    When installing from the `requirements.txt`, pip will download each package and build it.  Once all the packages have been successfully downloaded and built will they all be installed in one go.  If at any point, download failed or the build failed, none of the packages will be installed.
 
 ## PyFlakes
 
