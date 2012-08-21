@@ -9,6 +9,7 @@
 
 ### Storage
 1. [[MongoDB]]
+1. [[MySQL]]
 1. [[PostgreSQL]]
 
 ### OS
