@@ -24,4 +24,9 @@
 
         heroku rake db:migrate
 
+### After renaming your heroku app from the web
+
+    git remote rm heroku
+    git remote add heroku git@heroku.com:yourapp.git
+
 [Reference](http://docs.heroku.com/stack)
