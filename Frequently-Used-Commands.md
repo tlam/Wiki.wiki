@@ -67,6 +67,7 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 
         git rm --cached indexed_file
 1. Cloning from remote ssh with a specific port 1234
+
         git clone ssh://username@10.123.45.67:1234/home/username/project
 
 1. Checking out from master
