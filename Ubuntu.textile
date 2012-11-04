@@ -1,5 +1,3 @@
-h3. 10.04 Lucid
-
 # Find and kill a zombie process
 <pre><code>~$ ps l | grep Z
 ~$ kill -9 <PPID>
@@ -19,6 +17,8 @@ Check the available eth# in with @ifconfig -a@ and use that eth# in the networki
 [[https://help.ubuntu.com/community/SSH/OpenSSH/Keys]]
 # List installed packages
 <pre>dpkg --get-selections</pre>
+# Codecs not part of the official release
+[[https://help.ubuntu.com/community/Medibuntu]]
 
 h3. VPN
 
