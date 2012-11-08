@@ -9,57 +9,66 @@
 1. Restart GUI from the CLI:
 
         sudo /etc/init.d/gdm restart
-# Install a @.deb@ file
-<pre>sudo dpkg -i rabbitmq-server_2.1.0-1_all.deb</pre>
-# VM not on the network
+1. Install a @.deb@ file
+
+        sudo dpkg -i rabbitmq-server_2.1.0-1_all.deb
+1. VM not on the network
 [[http://www.howtogeek.com/wiki/Fixing_%22Failed_to_bring_up_eth0%22_in_Ubuntu_Virtual_Machine]]
 Check the available eth# in with @ifconfig -a@ and use that eth# in the networking file.
-# X session error log:
-<pre>/home/tlam/.xsession-errors</pre>
-# Private and public key generation
+1. X session error log:
+
+        /home/tlam/.xsession-errors
+1. Private and public key generation
 [[https://help.ubuntu.com/community/SSH/OpenSSH/Keys]]
-# List installed packages
-<pre>dpkg --get-selections</pre>
-# Codecs not part of the official release
+1. List installed packages
+
+        dpkg --get-selections</pre>
+1. Codecs not part of the official release
 [[https://help.ubuntu.com/community/Medibuntu]]
-# Reading CBR with Comix
+1. Reading CBR with Comix
 If your freshly installed `Comix` cannot read `CBR` files.
-<pre>
-sudo apt-get remove unrar
-sudo apt-get remove unrar-free
-sudo apt-get install unrar
-</pre>
 
-h3. VPN
+        sudo apt-get remove unrar
+        sudo apt-get remove unrar-free
+        sudo apt-get install unrar
 
-System > Preferences > Network Connections > VPN
+### VPN
 
-h3. Guest VM
+    System > Preferences > Network Connections > VPN
 
-# Check if VMware tools is running:
-<pre>/etc/init.d/vmware-tools status</pre>
-# Run VMware tools:
-<pre>/etc/init.d/vmware-tools start</pre>
-# Run VMware tools as a service:
-<pre>sudo service vmware-tools start</pre>
+### Guest VM
 
-h3. Generating CSR
+1. Check if VMware tools is running:
+
+        /etc/init.d/vmware-tools status
+1. Run VMware tools:
+
+        /etc/init.d/vmware-tools start
+1. Run VMware tools as a service:
+
+        sudo service vmware-tools start
+
+### Generating CSR
 
 Generate an insecure key with a 2048-bit key length:
-<pre>openssl genrsa -out server.key 2048</pre>
+
+    openssl genrsa -out server.key 2048
 
 Create a CSR:
-<pre>openssl req -new -key server.key -out server.csr</pre>
+
+    openssl req -new -key server.key -out server.csr
 References: [[http://www.geotrust.com/resources/csr/apache2.htm]]
 
-h3. Setup
+### Setup
 
-# Install SSH
-<pre>sudo apt-get install openssh-server</pre>
-# Upgrade current OS
-<pre>sudo apt-get update && sudo apt-get upgrade</pre>
+1. Install SSH
 
-h3. Email with Exim
+        sudo apt-get install openssh-server
+1. Upgrade current OS
 
-# Install exim: @sudo apt-get install exim4@
-# Configure anytime: @sudo dpkg-reconfigure exim4-config@
+        sudo apt-get update && sudo apt-get upgrade
+
+### Email with Exim
+
+1. Install exim: `sudo apt-get install exim4`
+1. Configure anytime: `sudo dpkg-reconfigure exim4-config`
