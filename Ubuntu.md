@@ -1,11 +1,14 @@
-# Find and kill a zombie process
-<pre><code>~$ ps l | grep Z
-~$ kill -9 <PPID>
-</code></pre>
-# Upgrade the current linux distribution from the CLI:
-<pre>apt-get dist-upgrade</pre>
-# Restart GUI from the CLI:
-<pre>sudo /etc/init.d/gdm restart</pre>
+1. Find and kill a zombie process
+
+        ~$ ps l | grep Z
+        ~$ kill -9 <PPID>
+1. Upgrade the current linux distribution from the CLI:
+
+        apt-get dist-upgrade
+
+1. Restart GUI from the CLI:
+
+        sudo /etc/init.d/gdm restart
 # Install a @.deb@ file
 <pre>sudo dpkg -i rabbitmq-server_2.1.0-1_all.deb</pre>
 # VM not on the network
