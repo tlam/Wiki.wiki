@@ -25,8 +25,7 @@ Check the available eth# in with @ifconfig -a@ and use that eth# in the networki
         dpkg --get-selections</pre>
 1. Codecs not part of the official release
 [[https://help.ubuntu.com/community/Medibuntu]]
-1. Reading CBR with Comix
-If your freshly installed `Comix` cannot read `CBR` files.
+1. Reading CBR with Comix if your freshly installed `Comix` cannot read `CBR` files.
 
         sudo apt-get remove unrar
         sudo apt-get remove unrar-free
