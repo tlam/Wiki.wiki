@@ -19,6 +19,13 @@ Check the available eth# in with @ifconfig -a@ and use that eth# in the networki
 <pre>dpkg --get-selections</pre>
 # Codecs not part of the official release
 [[https://help.ubuntu.com/community/Medibuntu]]
+# Reading CBR with Comix
+If your freshly installed `Comix` cannot read `CBR` files.
+<pre>
+sudo apt-get remove unrar
+sudo apt-get remove unrar-free
+sudo apt-get install unrar
+</pre>
 
 h3. VPN
 
