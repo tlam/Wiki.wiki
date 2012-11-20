@@ -30,6 +30,9 @@ Check the available eth# in with @ifconfig -a@ and use that eth# in the networki
         sudo apt-get remove unrar
         sudo apt-get remove unrar-free
         sudo apt-get install unrar
+1. Completely remove a package and its configuration files
+
+        sudo apt-get purge postgresql
 
 ### VPN
 
