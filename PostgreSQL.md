@@ -11,6 +11,9 @@
 1. Start a postgres server:
 
         sudo postgresql start
+1. Location of `pg_hba.conf` on the mac
+
+        /Library/PostgreSQL/9.1/data/pg_hba.conf
 
 ### From a psql shell:
 
