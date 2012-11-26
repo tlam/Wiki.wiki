@@ -49,14 +49,15 @@ In @/etc/hosts@, set the server's IP to the new domain name:
         set shiftwidth=4
         set expandtab
         set autoindent
-
 1. Delete all lines with keywords:
 
         g/somekeywords/d
-
 1. Search and replace
 
         :%s/search_string/replacement_string/g
+1. Remove `^M` characters:
+
+        :%s/[ctrlkey+v and ctrl-key+M]//g
 
 
 ### git
