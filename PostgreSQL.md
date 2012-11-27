@@ -14,6 +14,9 @@
 1. Location of `pg_hba.conf` on the mac
 
         /Library/PostgreSQL/9.1/data/pg_hba.conf
+1. Using postgres client only
+
+        sudo apt-get install libpq-dev
 
 ### From a psql shell:
 
