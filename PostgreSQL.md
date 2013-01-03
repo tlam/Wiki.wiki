@@ -57,5 +57,11 @@
 1. List all table that starts with a specific prefix
 
         SELECT tablename FROM pg_tables WHERE tablename LIKE 'product%';
+1. Checks user permission
+
+        SELECT * FROM pg_user;
+1. Give user `CREATEDB` permission
+
+        ALTER USER tlam CREATEDB;
         
 [Reference](http://www.yolinux.com/TUTORIALS/LinuxTutorialPostgreSQL.html)
