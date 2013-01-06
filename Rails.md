@@ -1,3 +1,15 @@
+# Rails 3 under development environment
+
+1. Install rvm
+1. From your rails project, install your gems to `vendor/bundle`
+
+        bundle install --path vendor/bundle
+1. Start rails from `script/rails` which will use gems from `vendor/bundle`:
+
+        script/rails s
+
+_NOTE:_ The above is similar to Python's virtualenv in isolating specific library versions to a specific location
+
 ### Rails starting
 
 1. Starts a new project:
