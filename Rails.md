@@ -4,6 +4,11 @@
 1. From your rails project, install your gems to `vendor/bundle`
 
         bundle install --path vendor/bundle
+1. In your rails project, there will be a file called `.bundle/config` created which will have:
+
+        ---
+        BUNDLE_PATH: vendor/bundle
+        BUNDLE_DISABLE_SHARED_GEMS: '1'
 1. Start rails from `script/rails` which will use gems from `vendor/bundle`:
 
         script/rails s
