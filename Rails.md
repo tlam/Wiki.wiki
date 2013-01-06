@@ -1,19 +1,16 @@
-h3. Install
-
-# On Ubuntu 10.04, use rvm to install ruby 1.9.2-head and play with Rails beta 3
-"rvm":http://rvm.beginrescueend.com/rvm/install/
-
-h3. Rails 3
+### Rails 3
 
 If you have been playing with Rails 3 since beta 1, you might want to check your @~/rails_project/Gemfile@ to make sure it's using the proper beta version.  For instance, if you currently have Rails beta 3 installed but developed a Rails 3 project from the first beta, you might change the following line in your @Gemfile@ from:
-<pre>gem "rails", "3.0.0.beta"</pre> to <pre>gem "rails", "3.0.0.beta3"</pre>
+`gem "rails", "3.0.0.beta"` to `gem "rails", "3.0.0.beta3"`
 
 Alternatively, just start a new project with your current version of Rails and check the content of the newly generated @Gemfile@,
 
-# Starts a new project:
-<pre>rails project -d postgresql</pre>
-# Configure your database connection settings, edit:
-<pre>project/config/database.yml</pre>
+1. Starts a new project:
+
+        rails project -d postgresql
+1. Configure your database connection settings, edit:
+
+        project/config/database.yml
 # Create your database:
 <pre>rake db:create</pre>
 # Generate controller:
