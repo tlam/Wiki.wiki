@@ -73,5 +73,7 @@
 
         # TYPE  DATABASE        USER            ADDRESS                 METHOD        
         local   all             nba_user        trust
-        
+
+    Reload the database: `sudo /etc/init.d/postgresql reload`
+
 [Reference](http://www.yolinux.com/TUTORIALS/LinuxTutorialPostgreSQL.html)
