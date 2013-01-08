@@ -63,5 +63,15 @@
 1. Give user `CREATEDB` permission
 
         ALTER USER tlam CREATEDB;
+
+### Adding new user and db setup
+
+1. Create a new user with `CREATEDB` permission:
+
+        CREATE USER nba_user WITH PASSWORD 'nba' CREATEDB;
+1. Give peer authentication to `nba_user` by adding the following line to `/etc/postgresql/9.2/main/pg_hba.conf`:
+
+        # TYPE  DATABASE        USER            ADDRESS                 METHOD        
+        local   all             nba_user        trust
         
 [Reference](http://www.yolinux.com/TUTORIALS/LinuxTutorialPostgreSQL.html)
