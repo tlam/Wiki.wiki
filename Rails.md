@@ -54,3 +54,6 @@ _NOTE:_ The above is similar to Python's virtualenv in isolating specific librar
 1. View all routes
 
         rake routes
+1. Run a script under the Rails environment where `test.rb` is at the project root folder:
+
+        script/rails runner "eval(File.read 'test.rb')"
