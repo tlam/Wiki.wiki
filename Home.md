@@ -1,6 +1,6 @@
 ## Frequently Used Commands
 
-[[Frequently Used Commands]]
+[[Frequently Used Commands]] - vi, git
 
 ### Language
 1. [[PHP]]
