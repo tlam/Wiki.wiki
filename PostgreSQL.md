@@ -63,6 +63,10 @@
 1. Give user `CREATEDB` permission
 
         ALTER USER tlam CREATEDB;
+1. Grant permission, after connecting to a database:
+
+        GRANT ALL ON ALL SEQUENCES IN SCHEMA public TO tlam
+        GRANT ALL ON ALL TABLES IN SCHEMA public TO tlam
 
 ### Adding new user and db setup
 
