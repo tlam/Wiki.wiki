@@ -57,3 +57,6 @@ _NOTE:_ The above is similar to Python's virtualenv in isolating specific librar
 1. Run a script under the Rails environment where `test.rb` is at the project root folder:
 
         script/rails runner "eval(File.read 'test.rb')"
+1. Rake under a specific environemtn:
+
+        rake db:schema:load RAILS_ENV=staging
