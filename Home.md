@@ -26,3 +26,7 @@
 1. [[jQuery]]
 1. [[Rails]]
 1. [[Rails 3 Authentication]]
+
+### Troubleshooting
+
+1. [[DSL with router]]
