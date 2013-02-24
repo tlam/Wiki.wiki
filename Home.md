@@ -24,6 +24,7 @@
 ### Frameworks
 1. [[Django]]
 1. [[jQuery]]
+1. [[nodejs]]
 1. [[Rails]]
 1. [[Rails 3 Authentication]]
 
