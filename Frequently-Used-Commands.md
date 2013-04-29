@@ -40,6 +40,9 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 1. Trace and ping together:
 
         mtr stackoverflow.com
+1. Show which processes are using a file, sometimes it only works with sudo
+
+        fuser logfile.log
 
 ### vi
 
