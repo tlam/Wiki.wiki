@@ -59,3 +59,9 @@ Make sure that your ethernet or wireless is connected to the network or internet
 ## PyFlakes
 
 PyFlakes is a great tool to clean up your code but it has some options lacking such as ignoring certain folders or warnings.
+
+## Nose
+
+1. Run a specific test in file `test_something.py` with class `TestSomething` specific test `test_somewhere`:
+
+        nosetests test_something:TestSomething.test_somewhere
