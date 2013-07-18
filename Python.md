@@ -65,3 +65,6 @@ PyFlakes is a great tool to clean up your code but it has some options lacking s
 1. Run a specific test in file `test_something.py` with class `TestSomething` specific test `test_somewhere`:
 
         nosetests test_something:TestSomething.test_somewhere
+1. Remove print suppression:
+
+        nosetests --nocapture test_something:TestSomething.test_somewhere
