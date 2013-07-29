@@ -74,3 +74,14 @@ References: [[http://www.geotrust.com/resources/csr/apache2.htm]]
 
 1. Install exim: `sudo apt-get install exim4`
 1. Configure anytime: `sudo dpkg-reconfigure exim4-config`
+
+### sendmail
+
+1. Create an email file called `test.email`:
+
+        Subject: Testing sendmail
+        I am testing sendmail locally.
+
+1. From the terminal:
+
+        sendmail someone@somewhere.com < test.email
