@@ -6,3 +6,16 @@
 1. Starting memcached as a daemon
 
         memcached -d -p 8000
+
+### Creating a new user
+
+    sudo dscl . -create /Users/postgres
+    sudo dscl . -create /Users/postgres UserShell /bin/bash
+    sudo dscl . -passwd /Users/postgres postgres
+    sudo dscl . -create /Users/postgres UniqueID 502
+    sudo dscl . -create /Users/postgres PrimaryGroupID 1000
+    sudo dscl . -create /Users/postgres NFSHomeDirectory /Users/postgres
+
+View user ids:
+
+    dscl . -list /Users uid
