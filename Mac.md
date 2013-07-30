@@ -19,3 +19,8 @@
 View user ids:
 
     dscl . -list /Users uid
+
+### Installing Xcode 4.6.4 Command Line Tools
+
+1. Once Xcode has been installed from the appstore, open Xcode and click on `Preferences...`
+1. Click `Downloads`, select `Command Line Tools` and click on `Install`.
