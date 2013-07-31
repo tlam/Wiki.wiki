@@ -18,10 +18,9 @@ Make sure that your ethernet or wireless is connected to the network or internet
 1. Profile module not present
 
         sudo apt-get install python-profiler
-1. Set sys encoding to utf-8 on Python 2.7.5, OSX 10.8 in your virtualenv.  Create `.virtualenvs/compass/lib/python2.7/sitecustomize.py` with:
+1. Set sys encoding to `utf-8` on Python 2.7.5, OSX 10.8 in your virtualenv.  Create `.virtualenvs/compass/lib/python2.7/sitecustomize.py` with:
 
         import sys
-
         sys.setdefaultencoding('utf-8')
 
 ## easy_install
