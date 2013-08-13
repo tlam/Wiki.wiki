@@ -77,4 +77,4 @@ PyFlakes is a great tool to clean up your code but it has some options lacking s
 
 1. Ignoring a specific warning, for example `E501 line too long (90 characters)`:
 
-        pep8 models.py --ignore=E501
+        pep8 --ignore=E501 models.py
