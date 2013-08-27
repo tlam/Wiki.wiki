@@ -22,6 +22,13 @@ Make sure that your ethernet or wireless is connected to the network or internet
 
         import sys
         sys.setdefaultencoding('utf-8')
+1. Printing JSON in the order the keys are originally ordered:
+
+        import collections
+        import json
+        import pprint
+
+        pprint.pprint(json.loads('{"hello": "world"}', object_pairs_hook=collections.OrderedDict).items())
 
 ## easy_install
 
