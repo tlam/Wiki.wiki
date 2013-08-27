@@ -9,7 +9,7 @@
 1. Restart GUI from the CLI:
 
         sudo /etc/init.d/gdm restart
-1. Install a @.deb@ file
+1. Install a `.deb` file
 
         sudo dpkg -i rabbitmq-server_2.1.0-1_all.deb
 1. VM not on the network
