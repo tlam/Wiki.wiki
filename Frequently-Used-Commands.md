@@ -80,6 +80,10 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 
         git reset -- deleted_file.py
         git checkout -- deleted_file.py
+1. Stash local change while updating tree:
+
+        git stash --patch
+Press `a` to stash the change you want and `d` to skip over the change you don't want stashed.  `git pull` and `git stash pop` can be followed to get the latest tree and merge the old change back.
 
 ### Apache
 
