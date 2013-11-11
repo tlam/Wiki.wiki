@@ -28,7 +28,7 @@
         DISKPART> exit
         C:\> bootrec /rebuildbcd
     The index still starts at 0 on Windows.  You can view the disk and partition list by typing `disk list` and `partition list` after selecting a disk.
-1. Reboot and go to Ubuntu on your 2nd hard drive try the following to see if Windows can be picked up by grub:
+1. Reboot and go to Ubuntu on your 2nd hard drive.  Try the following to see if Windows can be picked up by grub:
 
         sudo os-prober
         sudo update-grub
