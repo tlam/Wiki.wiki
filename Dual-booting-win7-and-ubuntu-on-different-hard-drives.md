@@ -4,10 +4,10 @@
 
 ### References
 
-http://askubuntu.com/questions/133725/cant-boot-windows-7-after-installing-ubuntu-12-04-lts
-https://help.ubuntu.com/community/Boot-Repair#Getting_Boot-Repair
-http://superuser.com/questions/241739/windows-7-cannot-boot-bootrec-reports-fs-not-found-or-corrupt
-http://pcsupport.about.com/od/windows7/ht/system-repair-disc-windows-7.htm
-http://www.tomshardware.com/news/win7-windows-7-mbr,10036.html
-http://answers.microsoft.com/en-us/windows/forum/windows_7-system/this-version-of-system-recovery-options-is-not/16d5d1e6-b383-451f-8bfe-c7501c582fe0
-http://pcsupport.about.com/od/toolsofthetrade/ss/windows-7-startup-repair_10.htm
+* http://askubuntu.com/questions/133725/cant-boot-windows-7-after-installing-ubuntu-12-04-lts
+* https://help.ubuntu.com/community/Boot-Repair#Getting_Boot-Repair
+* http://superuser.com/questions/241739/windows-7-cannot-boot-bootrec-reports-fs-not-found-or-corrupt
+* http://pcsupport.about.com/od/windows7/ht/system-repair-disc-windows-7.htm
+* http://www.tomshardware.com/news/win7-windows-7-mbr,10036.html
+* http://answers.microsoft.com/en-us/windows/forum/windows_7-system/this-version-of-system-recovery-options-is-not/16d5d1e6-b383-451f-8bfe-c7501c582fe0
+* http://pcsupport.about.com/od/toolsofthetrade/ss/windows-7-startup-repair_10.htm
