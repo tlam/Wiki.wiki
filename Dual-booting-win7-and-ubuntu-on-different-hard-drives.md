@@ -8,6 +8,8 @@
     1. Reduce the largest partition by 10MB and apply the change.
     1. Apply the above settings to the new partition
 1. [Move grub](http://askubuntu.com/questions/133725/cant-boot-windows-7-after-installing-ubuntu-12-04-lts) from `/dev/sdb` to `/dev/sda`.
+1. Grub will work at this point but only Ubuntu will be available from the menu.
+1. Attempt to fix the Win7 boot with the system repair disk.
 
 ### References
 
