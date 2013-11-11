@@ -1,13 +1,16 @@
 1. Install Windows 7 on `/dev/sda`
 1. Create the [Windows system repair disk](http://pcsupport.about.com/od/windows7/ht/system-repair-disc-windows-7.htm)
 1. Install Ubuntu on `/dev/sdb` with the recommended install.  At this point, grub will be installed on `/dev/sdb` and windows might not boot anymore.
-1. Use Boot Repair to move grub from `/dev/sdb` to `/dev/sda`.
+1. Use [Boot Repair](https://help.ubuntu.com/community/Boot-Repair#Getting_Boot-Repair) to move grub from `/dev/sdb` to `/dev/sda`.
     1. Boot Repair might not work, you will have to create an unformatted partition.
+    1. Boot Ubuntu from the USB, start Parted to create the partition
+    1. The partition is > 1MB, unformatted with a `bios_grub` flag.
+    1. Reduce the largest partition by 10MB and apply the change.
+    1. Apply the above settings to the new partition
+1. [Move grub](http://askubuntu.com/questions/133725/cant-boot-windows-7-after-installing-ubuntu-12-04-lts) from `/dev/sdb` to `/dev/sda`.
 
 ### References
 
-* http://askubuntu.com/questions/133725/cant-boot-windows-7-after-installing-ubuntu-12-04-lts
-* https://help.ubuntu.com/community/Boot-Repair#Getting_Boot-Repair
 * http://superuser.com/questions/241739/windows-7-cannot-boot-bootrec-reports-fs-not-found-or-corrupt
 * http://www.tomshardware.com/news/win7-windows-7-mbr,10036.html
 * http://answers.microsoft.com/en-us/windows/forum/windows_7-system/this-version-of-system-recovery-options-is-not/16d5d1e6-b383-451f-8bfe-c7501c582fe0
