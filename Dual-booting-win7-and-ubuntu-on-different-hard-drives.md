@@ -1,5 +1,7 @@
 1. Install Windows 7 on `/dev/sda`
-1. Create the [Windows system repair disk](http://pcsupport.about.com/od/windows7/ht/system-repair-disc-windows-7.htm)
+1. Create the Windows system repair disk after inserting a blank disk:
+
+        Click Start > All Programs > Maintenance > Create a System Repair Disc 
 1. Install Ubuntu on `/dev/sdb` with the recommended install.  At this point, grub will be installed on `/dev/sdb` and windows might not boot anymore.
 1. Use [Boot Repair](https://help.ubuntu.com/community/Boot-Repair#Getting_Boot-Repair) to move grub from `/dev/sdb` to `/dev/sda`.
     1. Boot Repair might not work, you will have to create an unformatted partition.
