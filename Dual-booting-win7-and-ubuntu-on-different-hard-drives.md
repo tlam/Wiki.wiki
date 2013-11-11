@@ -15,9 +15,24 @@
             This version of System Recovery Options is not compatible with the version of windows you are trying to repair. Try using a recovery disc that is compatible with this version of windows.
     1. The above might happen if you are using two different hard drives for your OS.
     1. Go to the bios > Advanced Mode > Boot tab.  Scroll down to `Hard Drive BBS Priorities`.  Make sure that the hard drive containing Windows starts is first.  Save your changes.
+1. System repair disk should load now and try to repair your PC at the command line.
+1. Follow the instructions as explained [here](http://superuser.com/questions/241739/windows-7-cannot-boot-bootrec-reports-fs-not-found-or-corrupt):
 
-### References
+        C:\> diskpart
+        DISKPART> select disk 0
+        DISKPART> select partition 0
+        DISKPART> active
+        DISKPART> extend filesystem
+        DISKPART> exit
+        C:\> bootrec /rebuildbcd
+    The index still starts at 0 on Windows.  You can view the disk and partition list by typing `disk list` and `partition list` after selecting a disk.
+1. Reboot and go to Ubuntu on your 2nd hard drive try the following to see if Windows can be picked up by grub:
 
-* http://superuser.com/questions/241739/windows-7-cannot-boot-bootrec-reports-fs-not-found-or-corrupt
-* http://www.tomshardware.com/news/win7-windows-7-mbr,10036.html
-* http://pcsupport.about.com/od/toolsofthetrade/ss/windows-7-startup-repair_10.htm
+        sudo os-prober
+        sudo update-grub
+1. If Windows is still not there, go back to the Windows recovery disk and this time, click on `Startup Repair` in the `System Recovery Options` as explained [here](http://www.tomshardware.com/news/win7-windows-7-mbr,10036.html).
+1. Go back to Ubuntu and run:
+
+        sudo os-prober
+        sudo update-grub
+    Windows should hopefully be in your grub list.
