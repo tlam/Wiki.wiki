@@ -31,3 +31,4 @@
 ### Troubleshooting
 
 1. [[DSL with router]]
+1. [[Dual booting Win7 and Ubuntu on different hard drives]]
