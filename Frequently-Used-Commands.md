@@ -48,7 +48,7 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 
 1. .vimrc
 
-        bc. set tabstop=4
+        set tabstop=4
         set shiftwidth=4
         set expandtab
         set autoindent
