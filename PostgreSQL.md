@@ -73,6 +73,9 @@
 
         GRANT ALL ON ALL SEQUENCES IN SCHEMA public TO tlam
         GRANT ALL ON ALL TABLES IN SCHEMA public TO tlam
+1. Display a procedure
+
+        \df+ the_procedure
 
 ### Adding new user and db setup
 
