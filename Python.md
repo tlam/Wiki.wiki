@@ -29,6 +29,15 @@ Make sure that your ethernet or wireless is connected to the network or internet
         import pprint
 
         pprint.pprint(json.loads('{"hello": "world"}', object_pairs_hook=collections.OrderedDict).items())
+1. String format number of decimal places:
+
+        >>> '{:.2f}'.format(3.145678)
+        '3.14'
+1. String format date:
+
+        >>> from datetime import datetime
+        >>> '{:%Y-%m-%d}'.format(datetime.now())
+        '2013-11-28'
 
 ## easy_install
 
