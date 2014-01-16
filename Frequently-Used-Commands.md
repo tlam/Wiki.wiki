@@ -43,6 +43,9 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 1. Show which processes are using a file, sometimes it only works with sudo
 
         fuser logfile.log
+1. Testing slow response from website
+
+        time curl -v https:/example.com
 
 ### vi
 
