@@ -29,6 +29,10 @@
 1. Reloading after making a change to pg_hba.conf
 
         pg_ctl reload -D /Library/PostgreSQL/9.1/data/
+
+   or
+
+        SELECT pg_reload_conf();
 1. `FATAL:  could not create shared memory segment: Cannot allocate memory` on OS X 10.6
 
         sudo sysctl -w kern.sysv.shmall=65536   #  Also add in /etc/sysctl.conf
