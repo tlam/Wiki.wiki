@@ -3,6 +3,7 @@
 [[Frequently Used Commands]] - vi, git
 
 ### Language
+1. [[Javascript]]
 1. [[Objective-C]]
 1. [[PHP]]
 1. [[Python]]
