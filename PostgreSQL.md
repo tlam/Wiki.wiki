@@ -20,6 +20,9 @@
 1. Using postgres client only
 
         sudo apt-get install libpq-dev
+1. On the mac, set the following under `.bash_profile`:
+
+        export PGHOST=localhost
 
 ### Other actions
 
