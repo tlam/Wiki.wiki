@@ -1,6 +1,7 @@
 ## Frequently Used Commands
 
 [[Frequently Used Commands]] - vi, git
+[[git and github]]
 
 ### Language
 1. [[Javascript]]
