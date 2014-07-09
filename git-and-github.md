@@ -22,7 +22,7 @@ Press `a` to stash the change you want and `d` to skip over the change you don't
 
 ### Branching
 
-1. Create a new branch called maple
+1. Create a new branch called `maple`
 
         git branch maple
 1. See all branches
