@@ -89,3 +89,7 @@ Assuming your server has hostname `lnx-something` and IP `a.b.c.d`, add the foll
 
         Virtual Machine > Settings > Network
 Change the network adapter is configured to: `Connect directly to the physical network (Bridged) Using: Autodetect`
+
+### Regular expression tester
+
+[Regex 101](http://regex101.com/)
