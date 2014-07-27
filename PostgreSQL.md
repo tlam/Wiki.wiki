@@ -3,7 +3,7 @@
 1. Reset password for psql `postgres` user:
 
         sudo su postgres -c psql template1
-        postgres=# ALTER USER postgres WITH PASSWORD ‘topsecret';
+        postgres=# ALTER USER postgres WITH PASSWORD 'topsecret';
 1. Reset password for unix `postgres` user and enter the same password as above:
 
         sudo passwd -d postgres
