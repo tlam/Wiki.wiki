@@ -6,6 +6,9 @@
 1. Starting memcached as a daemon
 
         memcached -d -p 8000
+1. Speed up terminal startup
+
+        sudo rm -rf /private/var/log/asl/*.asl
 
 ### Creating a new user
 
