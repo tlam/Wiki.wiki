@@ -86,6 +86,9 @@
 1. Check current queries
 
         SELECT query from pg_stat_activity;
+1. View triggers
+
+        SELECT tgname from pg_trigger;
 
 ### Adding new user and db setup
 
