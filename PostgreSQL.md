@@ -23,6 +23,15 @@
 1. On the mac, set the following under `.bash_profile`:
 
         export PGHOST=localhost
+1. For the following error message:
+
+        could not connect to server: Connection refused
+        Is the server running on host "192.168.23.129" and accepting
+        TCP/IP connections on port 5432?
+
+    Edit `/etc/postgresql/9.2/main/postgresql.conf` and add followed by a `restart`:
+
+        listen_addresses = '*'
 
 ### Other actions
 
