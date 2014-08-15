@@ -92,6 +92,9 @@
 1. Display a procedure
 
         \df+ the_procedure
+1. Show procedure source code
+
+         \ef the_procedure
 1. Check current queries
 
         SELECT query from pg_stat_activity;
