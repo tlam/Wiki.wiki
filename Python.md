@@ -38,6 +38,12 @@ Make sure that your ethernet or wireless is connected to the network or internet
         >>> from datetime import datetime
         >>> '{:%Y-%m-%d}'.format(datetime.now())
         '2013-11-28'
+1. Rounding up to 2dp:
+
+        import math
+
+        value = 416.325
+        print(math.ceil(value * 100) / 100.00)  # 416.33
 
 ## easy_install
 
