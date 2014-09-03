@@ -57,7 +57,7 @@
         pg_dump -a -t some_table > /tmp/some_table.sql
 1. Backup the schema of a specific table `some_table`:
 
-       pg_dump --host localhost --port 5432 --username "postgres" --role "postgres" --schema-only --file "some_table.sql" --table "some_table" "the_database_name"
+        pg_dump --host localhost --port 5432 --username "postgres" --role "postgres" --schema-only --file "some_table.sql" --table "some_table" "the_database_name"
 
 ### From a psql shell:
 
