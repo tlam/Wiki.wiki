@@ -32,6 +32,9 @@
     Edit `/etc/postgresql/9.2/main/postgresql.conf` and add followed by a `restart`:
 
         listen_addresses = '*'
+1. Connecting to SQLAlchemy without providing username or password:
+
+        SQLALCHEMY_DATABASE_URI = 'postgresql:///somedatabase'
 
 ### Other actions
 
