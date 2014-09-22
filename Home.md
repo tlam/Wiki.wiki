@@ -25,6 +25,7 @@
 1. [[Docker]]
 1. [[Heroku]]
 1. [[iOS]]
+1. [[nginx and uWSGI]]
 
 ### Frameworks
 1. [[Django]]
