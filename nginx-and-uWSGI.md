@@ -36,4 +36,4 @@ Flask profject structure:
 
     /home/gdev/.virtualenvs/myapp/bin/uwsgi --socket 0.0.0.0:8080 --protocol=http -w app:app &
 
-Access the web page at `your.ip.number:8080`
+Access the web page at `http://your.ip.number:8080`
