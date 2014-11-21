@@ -58,6 +58,9 @@
 
         kern.sysv.shmmax=1610612736  # max seg size
         kern.sysv.shmall=393216      # max total shared memory
+1. Backup entire database:
+
+        pg_dump name_of_database > name_of_backup_file
 1. Backup the data of a specific table `some_table`:
 
         pg_dump -a -t some_table > /tmp/some_table.sql
