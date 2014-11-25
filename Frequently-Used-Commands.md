@@ -93,3 +93,9 @@ Change the network adapter is configured to: `Connect directly to the physical n
 ### Regular expression tester
 
 [Regex 101](http://regex101.com/)
+
+### RabbitMQ
+
+Check for any pending messages:
+
+    sudo rabbitmqctl list_queues name messages messages_unacknowledged messages_ready consumers
