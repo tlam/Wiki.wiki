@@ -89,6 +89,11 @@ Assuming your server has hostname `lnx-something` and IP `a.b.c.d`, add the foll
 
         Virtual Machine > Settings > Network
 Change the network adapter is configured to: `Connect directly to the physical network (Bridged) Using: Autodetect`
+1. Speed improvement on Mac.  If your mac runs VMWare Fusion and the laptop is slow, shut down printer sharing.
+
+    1. Select VMWare Fusion
+    1. Virtual Machines > Settings > Printer
+    1. Toggle `Share Mac printers with Linux` to `OFF`
 
 ### Regular expression tester
 
