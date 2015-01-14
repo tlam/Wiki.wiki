@@ -37,7 +37,7 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 1. Find all symlinks from the current directory:
 
         find . -type l -exec ls -l {} \;
-1. Trace and ping together:
+1. Trace and ping together or online http://www.websitepulse.com/help/testtools.mtr-test.html:
 
         mtr stackoverflow.com
 1. Show which processes are using a file, sometimes it only works with sudo
