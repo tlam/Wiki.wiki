@@ -16,6 +16,14 @@ Use double quotes instead of single quotes when returning the data:
     * Displaying deprecated warnings
 
             python -Wd manage.py runserver 0.0.0.0:8000
+1. Using RequestFactory to construct fake request:
+
+        from django.test import RequestFactory
+
+        factory = RequestFactory()
+        request = factory.get(
+            '/home/', 
+            REMOTE_ADDR='192.168.0.160', HTTP_X_CLIENTSIDE='123.456.789.20:32495 -> 192.168.0.160:443')
 
 ### Running Django code from a script(sort of)
 
