@@ -38,6 +38,9 @@
 1. Connecting to SQLAlchemy without providing username or password:
 
         SQLALCHEMY_DATABASE_URI = 'postgresql:///somedatabase'
+1. Uninstall and older version on the mac:
+
+        open /Library/PostgreSQL/9.2/uninstall-postgresql.app
 
 ### Other actions
 
