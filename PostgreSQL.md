@@ -41,6 +41,7 @@
 1. Uninstall and older version on the mac:
 
         open /Library/PostgreSQL/9.2/uninstall-postgresql.app
+    Uninstall `psycopg2` and reinstall it after upgrading postgres.
 
 ### Other actions
 
