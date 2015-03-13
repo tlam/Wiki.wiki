@@ -42,6 +42,11 @@
 
         open /Library/PostgreSQL/9.2/uninstall-postgresql.app
     Uninstall `psycopg2` and reinstall it after upgrading postgres.
+1. Updating the port number on mac:
+
+        /etc/postgres-reg.ini
+        /Library/PostgreSQL/9.4/data/pg_hba.conf
+        /Library/PostgreSQL/9.4/data/postgresql.conf
 
 ### Other actions
 
