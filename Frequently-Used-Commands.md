@@ -64,7 +64,9 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 1. Remove `^M` characters:
 
         :%s/[ctrlkey+v and ctrl-key+M]//g
+1. Copy entire file to clipboard(Mac):
 
+        :%w !pbcopy
 
 
 ### Apache
