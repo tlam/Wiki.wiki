@@ -125,3 +125,22 @@ PyFlakes is a great tool to clean up your code but it has some options lacking s
     msg = 'yourrequest'
     response = requests.post(url, data=msg, headers=headers, verify=False)
     root = clean(response.content)
+
+# SNI support for Python 2.7.3
+
+SNI is currently only supported in Python 2.7.9 but we use 2.7.3
+
+
+1. Use [Python OpenSSL](https://urllib3.readthedocs.org/en/latest/security.html#openssl-pyopenssl)
+
+        pip install pyopenssl ndg-httpsclient pyasn1
+
+    1. Additional dependency with the above, check if `libffi-dev` is installed:
+     
+            apt-cache policy libffi-dev
+       If it is not present, you can install it with:
+            
+            sudo apt-get install libffi-dev
+1. Upgrade to latest [requests](http://docs.python-requests.org/en/latest/) 2.6.0 if your requests < 2.2.1
+
+After installing all the above, python requests will use Python OpenSSL instead of the default SSL lib.
