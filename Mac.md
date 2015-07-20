@@ -34,3 +34,8 @@ Installing python's cryptography gives that error.  Explicitly set `CFLAGS` to:
 
     export CFLAGS="-I/usr/include"
     pip install cryptography
+
+### Python-ldap on OSX Yosemite
+
+    export CFLAGS="-I$(xcrun --show-sdk-path)/usr/include/sasl"
+    pip install python-ldap
