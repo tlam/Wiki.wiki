@@ -28,6 +28,10 @@ View user ids:
 1. Once Xcode has been installed from the appstore, open Xcode and click on `Preferences...`
 1. Click `Downloads`, select `Command Line Tools` and click on `Install`.
 
+### Installing Xcode for OSX 10.10
+
+    xcode-select --install
+
 ### fatal error: 'CommonCrypto/CommonKeyDerivation.h' file not found
 
 Installing python's cryptography gives that error.  Explicitly set `CFLAGS` to:
