@@ -106,3 +106,9 @@ Change the network adapter is configured to: `Connect directly to the physical n
 Check for any pending messages:
 
     sudo rabbitmqctl list_queues name messages messages_unacknowledged messages_ready consumers
+
+### SASS
+
+In case of the following error `Error: File to import not found or unreadable: compass`, set the `SASS_PATH`:
+
+    export SASS_PATH=$BASE/static:$BASE/other_locations
