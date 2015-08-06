@@ -24,6 +24,12 @@ Use double quotes instead of single quotes when returning the data:
         request = factory.get(
             '/home/', 
             REMOTE_ADDR='192.168.0.160', HTTP_X_CLIENTSIDE='123.456.789.20:32495 -> 192.168.0.160:443')
+1. If template caching is on(`django.template.loaders.cached.Loader`), disable it:
+
+        TEMPLATE_LOADERS = (
+            'django.template.loaders.filesystem.Loader',
+            'django.template.loaders.app_directories.Loader',
+        )
 
 ### Running Django code from a script(sort of)
 
