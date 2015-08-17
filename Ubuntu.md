@@ -36,7 +36,16 @@ Check the available eth# in with @ifconfig -a@ and use that eth# in the networki
 
 ### VPN
 
-    System > Preferences > Network Connections > VPN
+1. Install openconnect:
+
+        sudo apt-get install network-manager-openconnect
+1. In the top taskbar, click on the network icon(arrow up, arrow down): VPN Connection > Configure VPN ...
+    1. Select Add 
+    1. Select VPN, Cisco
+    1. Gateway: `vpn.yournetwork.com`
+    1. Label it `Your Network`
+1. Click on the network icon again, VPN > Your Network
+1. Enter your regular auth
 
 ### Guest VM
 
