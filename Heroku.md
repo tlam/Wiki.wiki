@@ -29,4 +29,12 @@
     git remote rm heroku
     git remote add heroku git@heroku.com:yourapp.git
 
+### Re-connect a github repo to a heroku app
+
+    git remote add heroku git@heroku.com:project.git
+
+### Add new keys
+
+    heroku keys:add
+
 [Reference](http://docs.heroku.com/stack)
