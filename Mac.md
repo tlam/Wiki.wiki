@@ -43,3 +43,7 @@ Installing python's cryptography gives that error.  Explicitly set `CFLAGS` to:
 
     export CFLAGS="-I$(xcrun --show-sdk-path)/usr/include/sasl"
     pip install python-ldap
+
+### no member named 'llrint' in the global namespace issue on OSX 10.10.5
+
+Remove old SDKs under `/Developers/SDKs/`
