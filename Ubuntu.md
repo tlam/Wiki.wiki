@@ -33,6 +33,13 @@ Check the available eth# in with @ifconfig -a@ and use that eth# in the networki
 1. Completely remove a package and its configuration files
 
         sudo apt-get purge postgresql
+1. ssh with port and alias
+    1. In `.bash_profile`, add alias ubuntu='ssh -p 3022 user@localhost'
+    1. Reload `.bash_profile` with source `.bash_profile`
+    1. `ubuntu`
+1. scp with port number
+
+        scp -P 3022  file.zip tlam@localhost:/home/user
 
 ### VPN
 
