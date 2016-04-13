@@ -112,3 +112,8 @@ Check for any pending messages:
 In case of the following error `Error: File to import not found or unreadable: compass`, set the `SASS_PATH`:
 
     export SASS_PATH=$BASE/static:$BASE/other_locations
+
+### Virtual Box
+
+Use `Bridged Adapter` to allow ssh into the guest vm.
+Another way: http://stackoverflow.com/questions/5906441/how-to-ssh-to-a-virtualbox-guest-externally-through-a-host
