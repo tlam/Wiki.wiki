@@ -67,6 +67,9 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 1. Copy entire file to clipboard(Mac):
 
         :%w !pbcopy
+1. If the colour scheme is too bright on a white background, try the following colour scheme under `.vimrc`:
+
+        colorscheme delek
 
 
 ### Apache
