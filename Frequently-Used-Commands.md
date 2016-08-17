@@ -120,3 +120,11 @@ In case of the following error `Error: File to import not found or unreadable: c
 
 Use `Bridged Adapter` to allow ssh into the guest vm.
 Another way: http://stackoverflow.com/questions/5906441/how-to-ssh-to-a-virtualbox-guest-externally-through-a-host
+
+### Vagrant
+
+In the `Vagrantfile`, set the tags
+
+    ansible.tags = "some-task"
+
+Running `vagrant provision` will only run `some-task`
