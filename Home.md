@@ -11,6 +11,7 @@
 1. [[Ruby]]
 
 ### Storage
+1. [[Elasticsearch]]
 1. [[MongoDB]]
 1. [[MySQL]]
 1. [[PostgreSQL]]
