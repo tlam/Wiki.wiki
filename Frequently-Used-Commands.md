@@ -131,4 +131,4 @@ Running `vagrant provision` will only run `some-task`
 
 Alternatively:
 
-    export ANSIBLE_TAGS="some-tasks"; vagrant provision
+    ANSIBLE_TAGS="some-tasks"; vagrant provision
