@@ -54,6 +54,10 @@ Check the available eth# in with @ifconfig -a@ and use that eth# in the networki
 1. Click on the network icon again, VPN > Your Network
 1. Enter your regular auth
 
+For open vpn, use:
+
+        sudo openvpn --config client2.ovpn
+
 ### Guest VM
 
 1. Check if VMware tools is running:
