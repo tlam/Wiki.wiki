@@ -12,8 +12,7 @@
 
 Running triggers from mysql cli or Sequel Pro:
 
-    drop trigger my_table_update
-
+    DROP TRIGGER my_table_update
 
     DELIMITER $$
     CREATE TRIGGER my_table_update BEFORE UPDATE ON my_table
