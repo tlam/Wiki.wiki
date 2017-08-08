@@ -7,3 +7,20 @@
 1. Symlink the `mysql` under `/usr/local/`
 1. Add `export DYLD_LIBRARY_PATH=/usr/local/mysql/lib/` to `.bash_profile`
 1. Download and install [MySQL-python](http://sourceforge.net/projects/mysql-python/files/mysql-python/)
+
+### Triggers
+
+Running triggers from mysql cli or Sequel Pro:
+
+    drop trigger my_table_update
+
+
+    DELIMITER $$
+    CREATE TRIGGER my_table_update BEFORE UPDATE ON my_table
+                  FOR EACH ROW
+                  BEGIN
+                      IF (OLD.name != NEW.name) THEN
+                          SET NEW.update=1;
+                      END IF;
+                  END$$
+    DELIMITER ;
