@@ -45,13 +45,6 @@ Make sure that your ethernet or wireless is connected to the network or internet
         value = 416.325
         print(math.ceil(value * 100) / 100.00)  # 416.33
 
-## easy_install
-
-### Configure and Install easy_install for Python 2.7
-
-1. After installing Python 2.7, run the [script](http://peak.telecommunity.com/dist/ez_setup.py)
-1. `easy_install-2.7` should become available and @easy_install@ should default to the 2.7 version
-
 ### Commands
 
 1. Install into a specific python version
@@ -74,6 +67,9 @@ Make sure that your ethernet or wireless is connected to the network or internet
 1. Alternate way to activate
 
         source .virtualenvs/django/bin/activate
+1. Create a virtualenv with python3 bin inside it
+
+        mkvirtualenv -p `which python3` apython3virtualenv
 
 ## pip
 
