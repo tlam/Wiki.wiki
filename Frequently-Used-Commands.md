@@ -46,6 +46,9 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 1. Testing slow response from website
 
         time curl -v https:/example.com
+1. Get public IP from server:
+
+        dig TXT +short o-o.myaddr.l.google.com @ns1.google.com
 
 ### vi
 
