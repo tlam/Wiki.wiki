@@ -94,7 +94,7 @@
 1. Restoring a dump. Create the database as `postgres` and change the owner to app user:
 
         ALTER DATABASE local_database_dev OWNER TO new_owner;
- pass the database name and dump filename
+    pass the database name and dump filename
 
         psql local_database_dev < dump.sql
 1. Check the size of a database
