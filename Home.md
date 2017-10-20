@@ -43,5 +43,5 @@
 
 ## References
 
-https://devdocs.io
-https://tldr.sh/
+- https://devdocs.io
+- https://tldr.sh/
