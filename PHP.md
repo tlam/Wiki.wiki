@@ -65,18 +65,18 @@ On the mac, `mysql.sock` is located at `/tmp`.  In `/private/etc/php.ini`
 
 1. Copy the key
 
-    xclip -sel clip < ~/.ssh/id_rsa.pub
+        xclip -sel clip < ~/.ssh/id_rsa.pub
 1. SSH
 
-    ssh stoxstat@secureuk11.sgcpanel.com -p 18765
+        ssh stoxstat@secureuk11.sgcpanel.com -p 18765
 1. DB Config
 
-    common/config/main-local.php
+        common/config/main-local.php
 1. PHP Extensions
 
-    sudo apt-get install php7.0-mbstring
-    sudo apt-get install php-xml
-    sudo apt-get install php-curl
+        sudo apt-get install php7.0-mbstring
+        sudo apt-get install php-xml
+        sudo apt-get install php-curl
 1. Run yii
 
-    php yii serve
+        php yii serve
