@@ -66,9 +66,6 @@ On the mac, `mysql.sock` is located at `/tmp`.  In `/private/etc/php.ini`
 1. Copy the key
 
         xclip -sel clip < ~/.ssh/id_rsa.pub
-1. SSH
-
-        ssh stoxstat@secureuk11.sgcpanel.com -p 18765
 1. DB Config
 
         common/config/main-local.php
