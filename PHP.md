@@ -60,3 +60,27 @@ On the mac, `mysql.sock` is located at `/tmp`.  In `/private/etc/php.ini`
         'database' => 'gateau',
         'prefix' => '',
     );
+
+## Yii
+
+# Copy the key
+
+    xclip -sel clip < ~/.ssh/id_rsa.pub
+
+# SSH
+
+    ssh stoxstat@secureuk11.sgcpanel.com -p 18765
+
+# DB Config
+
+    common/config/main-local.php
+
+# PHP Extensions
+
+    sudo apt-get install php7.0-mbstring
+    sudo apt-get install php-xml
+    sudo apt-get install php-curl
+
+# Run yii
+
+    php yii serve
