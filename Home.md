@@ -40,6 +40,7 @@
 
 1. [[DSL with router]]
 1. [[Dual booting Win7 and Ubuntu on different hard drives]]
+1. [[PC Hardware]]
 
 ## References
 
