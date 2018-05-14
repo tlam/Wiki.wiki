@@ -42,3 +42,12 @@ Press `a` to stash the change you want and `d` to skip over the change you don't
 1. Delete a branch remotely
 
         git push origin --delete maple
+1. Git revert
+
+
+## Git Revert
+
+- Create a git branch, git branch revert-new-attribute
+- git checkout revert-new-attribute
+- git revert -m 1 abc123
+- git push --set-upstream origin revert-new-attribute
