@@ -135,3 +135,9 @@ Running `vagrant provision` will only run `some-task`
 Alternatively:
 
     ANSIBLE_TAGS="some-tasks"; vagrant provision
+
+### Ansible
+
+Private keys can have their new line characters preserved by storing them between single quotes in the vault file, for example:
+
+    private_key: '----PRIVATE KEY---- abc\n123\ndef\n---'
