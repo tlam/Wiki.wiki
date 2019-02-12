@@ -3,7 +3,7 @@
 1. Access psql:
 
         sudo su - postgres
-  1. Alternatively
+    1. Alternatively
 
         psql postgres
 1. Reset password for psql `postgres` user:
