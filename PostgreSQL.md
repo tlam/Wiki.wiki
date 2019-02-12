@@ -3,6 +3,9 @@
 1. Access psql:
 
         sudo su - postgres
+  1. Alternatively
+
+        psql postgres
 1. Reset password for psql `postgres` user:
 
         sudo su postgres -c psql template1
