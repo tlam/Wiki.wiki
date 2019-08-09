@@ -17,6 +17,7 @@
 1. [[PostgreSQL]]
 
 ### OS
+1. [[CentOS]]
 1. [[Mac]]
 1. [[Ubuntu]]
 
