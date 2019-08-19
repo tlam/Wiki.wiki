@@ -47,3 +47,7 @@ Installing python's cryptography gives that error.  Explicitly set `CFLAGS` to:
 ### no member named 'llrint' in the global namespace issue on OSX 10.10.5
 
 Remove old SDKs under `/Developers/SDKs/`
+
+### Copy file content without new line character
+
+    cat ~/.ssh/id_rsa.pub | tr -d '\n' | pbcopy
