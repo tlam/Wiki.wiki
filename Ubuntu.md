@@ -40,6 +40,9 @@ Check the available eth# in with @ifconfig -a@ and use that eth# in the networki
 1. scp with port number
 
         scp -P 3022  file.zip tlam@localhost:/home/user
+1. List opened deleted files
+
+        lsof | grep deleted
 
 ### VPN
 
