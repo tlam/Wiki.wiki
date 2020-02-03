@@ -77,6 +77,23 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 
         colorscheme delek
 
+### Vim Pathogen
+
+1. Create the folder `.vim/bundle` if it does not exist
+1. From `.vim/bundle`, install `vim-pathogen`:
+
+        git clone https://github.com/tpope/vim-pathogen.git
+1. In your `.vimrc` file, add the following to the top:
+
+         " enable vim-pathogen
+         runtime bundle/vim-pathogen/autoload/pathogen.vim
+         execute pathogen#infect()
+1. You can then install custom themes such as [onedark](https://github.com/joshdick/onedark.vim) under `.vim/bundle` with:
+
+        git clone https://github.com/joshdick/onedark.vim
+1. Activate the theme by adding the following in your `.vimrc`:
+
+        colorscheme onedark
 
 ### Apache
 
