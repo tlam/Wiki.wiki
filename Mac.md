@@ -51,3 +51,8 @@ Remove old SDKs under `/Developers/SDKs/`
 ### Copy file content without new line character
 
     cat ~/.ssh/id_rsa.pub | tr -d '\n' | pbcopy
+
+### Terminal Theme Configuration
+
+- Download the [One Dark.terminal](https://github.com/nathanbuchar/atom-one-dark-terminal/blob/master/scheme/terminal/One%20Dark.terminal) and double click on it to automatically add it to the list of themes
+- Open `Terminal`, `Preferences`, you will find the `One Dark` them in the list of themes. Set it to `Default` to use it.
