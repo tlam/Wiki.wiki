@@ -12,6 +12,7 @@
 
 ### Storage
 1. [[Elasticsearch]]
+1. [[Memcached]]
 1. [[MongoDB]]
 1. [[MySQL]]
 1. [[PostgreSQL]]
