@@ -18,8 +18,7 @@
 1. Stash local change while updating tree:
 
         git stash --patch
-Press `a` to stash the change you want and `d` to skip over the change you don't want stashed.  `git pull` and `git stash pop` can be followed to get the latest tree and merge the old change back.
-
+    Press `a` to stash the change you want and `d` to skip over the change you don't want stashed.  `git pull` and `git stash pop` can be followed to get the latest tree and merge the old change back.
 1. Disable paged output for `git branch`
 
         git config --global pager.branch false
