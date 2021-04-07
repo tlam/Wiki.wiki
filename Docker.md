@@ -13,3 +13,9 @@
 1. Remove all docker containers
 
         docker rm `docker ps --no-trunc -aq`
+1. List docker containers
+
+        docker ps
+1. ssh into a docker container with the container id
+
+        docker exec -it f9b48df9f27c bash
