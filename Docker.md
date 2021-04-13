@@ -19,3 +19,6 @@
 1. ssh into a docker container with the container id
 
         docker exec -it f9b48df9f27c bash
+1. ssh into a docker container using the service name `server`
+
+        docker-compose exec server bash
