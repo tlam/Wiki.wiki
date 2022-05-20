@@ -161,3 +161,8 @@ Alternatively:
 Private keys can have their new line characters preserved by storing them between single quotes in the vault file, for example:
 
     private_key: '----PRIVATE KEY---- abc\n123\ndef\n---'
+
+### ZSH
+
+- https://medium.com/@satriajanaka09/setup-zsh-oh-my-zsh-powerlevel10k-on-ubuntu-20-04-c4a4052508fd
+- https://medium.com/@shivam1/make-your-terminal-beautiful-and-fast-with-zsh-shell-and-powerlevel10k-6484461c6efb
