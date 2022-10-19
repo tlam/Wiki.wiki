@@ -38,6 +38,10 @@
 1. [[Rails]]
 1. [[ReactJS]]
 
+### Tools
+
+1. [[VSCode]]
+
 ### Troubleshooting
 
 1. [[DSL with router]]
