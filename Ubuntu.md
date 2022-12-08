@@ -43,6 +43,9 @@ Check the available eth# in with @ifconfig -a@ and use that eth# in the networki
 1. List opened deleted files
 
         lsof | grep deleted
+1. Check amount of free inodes
+
+        df --inodes .
 
 ### VPN
 
