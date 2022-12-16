@@ -52,6 +52,9 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 1. Check network connection to a rabbitmq server
 
         nc -v somequeue 5672
+1. Check deleted opened files
+
+        lsof | grep deleted
 
 ### vi
 
