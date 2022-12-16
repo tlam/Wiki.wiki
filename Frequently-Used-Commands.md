@@ -55,6 +55,9 @@ In @/etc/hosts@, set the server's IP to the new domain name:
 1. Check deleted opened files
 
         lsof | grep deleted
+1. Check inodes usage
+
+        df -i
 
 ### vi
 
