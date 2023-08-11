@@ -22,3 +22,6 @@
 1. ssh into a docker container using the service name `server`
 
         docker-compose exec server bash
+1. Connect from a container to a service on the host
+
+        http://host.docker.internal
