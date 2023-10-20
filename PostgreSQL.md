@@ -131,6 +131,11 @@
 1. View triggers
 
         SELECT tgname from pg_trigger;
+1. Filter on an attribute in a jsonb column called `data`:
+
+    SELECT *
+    FROM table
+    WHERE data->>'some_attribute' = 'some value;
 
 ### Adding new user and db setup
 
