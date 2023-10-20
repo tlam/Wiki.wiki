@@ -23,3 +23,7 @@ Running triggers from mysql cli or Sequel Pro:
                       END IF;
                   END$$
     DELIMITER ;
+
+### Simple GUI for Mac
+
+https://github.com/Sequel-Ace/Sequel-Ace
