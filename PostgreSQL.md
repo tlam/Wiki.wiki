@@ -144,4 +144,9 @@
 
     Reload the database: `sudo /etc/init.d/postgresql reload`
 
+### Mac GUIs
+
+- https://www.macpostgresclient.com/
+- https://tableplus.com/
+
 [Reference](http://www.yolinux.com/TUTORIALS/LinuxTutorialPostgreSQL.html)
