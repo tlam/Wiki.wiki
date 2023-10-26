@@ -133,9 +133,16 @@
         SELECT tgname from pg_trigger;
 1. Filter on an attribute in a jsonb column called `data`:
 
-    SELECT *
-    FROM table
-    WHERE data->>'some_attribute' = 'some value;
+        SELECT *
+        FROM table
+        WHERE data->>'some_attribute' = 'some value;
+1. Copying data from a table to a csv and back to another table:
+
+        # In staging server
+        COPY country TO ~/country.csv WITH (FORMAT csv);
+
+        # Local db
+        COPY country FROM ~/country.csv WITH (FORMAT csv);
 
 ### Adding new user and db setup
 
