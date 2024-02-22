@@ -144,6 +144,18 @@
         # Local db
         COPY country FROM ~/country.csv WITH (FORMAT csv);
 
+### Schemas
+
+1. List all schemas
+
+        \dn
+1. Check the current search path, it might default to public
+
+        SHOW search_path;
+1. Switch the search_path to a specific schema
+
+        SET search_path TO other_schema
+
 ### Adding new user and db setup
 
 1. Create a new user with `CREATEDB` permission:
