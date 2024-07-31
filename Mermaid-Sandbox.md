@@ -13,10 +13,11 @@ sequenceDiagram
     actor User
     participant Web
     participant DB
-    participant Confluent
     User->>Web: Create entry
     Web->>DB: Store data
-    Note over Web,DB: Automatically creates first child.
-    Note over Web,DB: Entry tracks child.
-    DB->>Confluent: Publish data
+    Note over Web,DB: Automatically creates first leaf.
+    Note over Web,DB: Entry tracks leaf.
+    Entry Producer->>Confluent: Publish entry data
+    Leaf Producer->>Confluent: Publish leaf data
+    Entry Producer->>Confluent: Re-publish entry data with leaf id
 ```
