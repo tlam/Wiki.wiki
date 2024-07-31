@@ -10,7 +10,13 @@ C -->|Two| E[Result 2]
 
 ```mermaid
 sequenceDiagram
-    Alice->>John: Hello John, how are you?
-    John-->>Alice: Great!
-    Alice-)John: See you later!
+    actor User
+    participant Web
+    participant DB
+    participant Confluent
+    User->>Web: Create entry
+    Web->>DB: Store data
+    Note over Web,DB: Automatically creates first child.
+    Note over Web,DB: Entry tracks child.
+    DB->>Confluent: Publish data
 ```
