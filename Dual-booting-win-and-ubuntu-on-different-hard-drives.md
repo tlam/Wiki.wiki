@@ -1,3 +1,21 @@
+## Dual Boot Win 10
+
+1. If Windows is still legacy mode, [convert to UEFI](https://answers.microsoft.com/en-us/windows/forum/all/convert-an-existing-windows-10-installation-from/aa8c2de3-460b-4a8c-b30b-641405f800d7) if possible.
+1. Boot to the Recovery environment. On the Lock screen, press and hold the Shift key while choosing Restart from the Power menu. Continue pressing the shift key until you see the Windows Recovery environment, asking you to select an option. 
+1. Click Troubleshoot>Advanced options>Command Prompt.
+```
+mbr2gpt.exe /validate
+mbr2gpt.exe /convert
+```
+1. In the bios, move the UEFI windows icon to first
+1. In Ubuntu, re-configure grub:
+```
+sudo os-prober
+sudo update-grub
+```
+
+## Dual Boot Win 7
+
 1. Install Windows 7 on `/dev/sda`
 1. Create the Windows system repair disk after inserting a blank disk:
 
