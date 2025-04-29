@@ -7,6 +7,11 @@
 mbr2gpt.exe /validate
 mbr2gpt.exe /convert
 ```
+1. If the above returns `Failed to retrieve geometry`, find the disk id in disk management and run:
+```
+mbr2gpt.exe /disk:0 /validate
+type x:\setupact.log | more
+```
 1. In the bios, move the UEFI windows icon to first
 1. In Ubuntu, re-configure grub:
 ```
