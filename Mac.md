@@ -9,6 +9,10 @@
 1. Speed up terminal startup
 
         sudo rm -rf /private/var/log/asl/*.asl
+1. Find a PID running on a port `8080` and locate the process
+
+        lsof -Pi :8080
+        ps -ax | grep -i <PID>
 
 ### Creating a new user
 
