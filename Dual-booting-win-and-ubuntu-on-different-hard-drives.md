@@ -1,3 +1,30 @@
+## Dual Boot Win 11
+
+Ubuntu will boot first from the bios.
+- In the bios, ensure that `Fast Boot` is disabled
+
+If the above still give `hd0,gpt3 not found` for Windows boot, try:
+
+1. Boot the computer with the Windows UEFI USB stick
+1. Select `Repair your computer` > `Troubleshoot` > `Advanced options` > `Command Prompt`
+1. Find your windows disk, the EFI partition and assign it a letter that is not used. The following assumes windows is on disk 0 and the EFI partition is on 2.
+
+    ```
+    diskpart
+    list disk
+    select disk 0
+    list volume
+    select volume 2
+    assign letter=g
+    ```
+1. Go back to the command prompt and run
+
+    ```
+    cd /d g:\EFI\Microsoft\Boot
+    bootrec /fixboot
+    bcdboot C:\windows /s g:
+1. Remove the Windows USB and reboot
+
 ## Dual Boot Win 10
 
 1. If Windows is still legacy mode, [convert to UEFI](https://answers.microsoft.com/en-us/windows/forum/all/convert-an-existing-windows-10-installation-from/aa8c2de3-460b-4a8c-b30b-641405f800d7) if possible.
