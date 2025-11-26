@@ -5,6 +5,7 @@
 
 ### Language
 1. [[Elixir]]
+1. [[Go]]
 1. [[Javascript]]
 1. [[Objective-C]]
 1. [[PHP]]
