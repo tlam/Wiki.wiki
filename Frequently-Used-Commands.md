@@ -67,6 +67,10 @@ In @/etc/hosts@, set the server's IP to the new domain name:
         set shiftwidth=4
         set expandtab
         set autoindent
+        set re=0
+        set mouse=r
+        filetype plugin indent on
+        syntax on
 1. Delete all lines with keywords:
 
         :g/somekeywords/d
